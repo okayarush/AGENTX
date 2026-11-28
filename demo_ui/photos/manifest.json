@@ -1,0 +1,7 @@
+{
+  "_readme": "Drop real photographs into demo_ui/photos/ and map them here. The storefront uses them automatically. Resolution order: by_product[product_id] -> by_category_colour['category|colour'] -> by_category[category]. Each value is an array of image paths (front, back, detail, ...) relative to demo_ui/, e.g. [\"photos/hoodie-navy-1.jpg\", \"photos/hoodie-navy-2.jpg\"]. 'hero' is an optional editorial photograph for the top of the page.",
+  "hero": null,
+  "by_product": {},
+  "by_category_colour": {},
+  "by_category": {}
+}

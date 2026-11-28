@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>URBANXY</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="nav">
+    <a class="wordmark" href="#" aria-label="URBANXY home">URBANXY</a>
+    <nav class="nav-links" aria-label="Departments">
+      <a href="#">Men</a><a href="#">Women</a><a href="#">Accessories</a><a href="#">New Arrivals</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" id="navSearch" type="button" aria-label="Search">
+        <svg viewBox="0 0 24 24" width="20" height="20"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </button>
+      <button class="icon-btn" id="navWish" type="button" aria-label="Wishlist">
+        <svg viewBox="0 0 24 24" width="20" height="20"><path d="M12 21s-7-4.35-9.5-9A5.5 5.5 0 0 1 12 6.5 5.5 5.5 0 0 1 21.5 12c-2.5 4.65-9.5 9-9.5 9z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        <span class="count" id="wishCount" hidden>0</span>
+      </button>
+      <button class="icon-btn" id="navCart" type="button" aria-label="Bag">
+        <svg viewBox="0 0 24 24" width="20" height="20"><path d="M5 8h14l-1 12H6zM9 8V6.5a3 3 0 0 1 6 0V8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        <span class="count" id="cartCount" hidden>0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Model performance strip (live from /api/bootstrap) -->
+  <div class="perf" aria-label="Model performance on dev.jsonl">
+    <span class="perf-label">Benchmark · dev.jsonl</span>
+    <span class="perf-group perf-ours">
+      <span class="perf-name">AgentX</span>
+      <span class="perf-item"><b class="mono" id="benchScore">–</b> score</span>
+      <span class="perf-item"><b class="mono" id="benchAcc">–</b> accuracy</span>
+      <span class="perf-item"><b class="mono" id="benchWrong">–</b> wrong commits</span>
+      <span class="perf-item"><b class="mono" id="benchSearches">–</b> searches / request</span>
+    </span>
+    <span class="perf-group perf-base">
+      <span class="perf-name">Baseline</span>
+      <span class="perf-item"><b class="mono" id="benchBaseScore">–</b> score</span>
+      <span class="perf-item"><b class="mono" id="benchBaseAcc">–</b> accuracy</span>
+    </span>
+  </div>
+
+  <section class="hero">
+    <div class="hero-photo" id="heroPhoto" hidden></div>
+    <div class="hero-copy">
+      <h1>Find exactly what you’re looking for.</h1>
+      <p>Your words. Your preferences. Your perfect match. Shopping powered by AgentX.</p>
+    </div>
+
+    <div class="console" aria-label="AgentX natural-language search">
+      <div class="scenes" id="presets" role="group" aria-label="Examples"></div>
+
+      <div class="ask" id="searchbar">
+        <svg class="ask-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        <div class="field">
+          <input id="queryInput" class="query-input" type="text" autocomplete="off" spellcheck="false"
+                 placeholder="Describe what you want — “black hoodie under ₹2,000, size L”" aria-label="Shopping request">
+          <div id="queryStage" class="query-stage" hidden tabindex="0" role="button" aria-label="Streaming request. Click to edit."></div>
+        </div>
+        <div class="controls" role="group" aria-label="Playback">
+          <button class="ctl ctl-main" id="btnPlay" type="button"><span class="glyph" id="btnGlyph">▶</span><span id="btnPlayLabel">Play</span></button>
+          <button class="ctl" id="btnStep" type="button">Step +1 word</button>
+          <button class="ctl" id="btnReset" type="button">Reset</button>
+          <button class="ctl ctl-speed" id="btnSpeed" type="button" title="Playback speed">1x</button>
+        </div>
+      </div>
+
+      <div class="status is-listening" id="banner" role="status" aria-live="polite">
+        <span class="dot"></span>
+        <span class="status-badge" id="bannerBadge">Listening</span>
+        <span class="status-text" id="bannerText">Pick an example or describe what you want, then press Play.</span>
+      </div>
+
+      <div class="change-row" role="group" aria-label="Change your mind while it plays">
+        <span class="change-label">Change your mind</span>
+        <button class="change" type="button" data-inject="no wait, white">“no wait, white”</button>
+        <button class="change" type="button" data-inject="under 900">“under 900”</button>
+        <button class="change" type="button" data-inject="actually large">“actually large”</button>
+        <span class="change-note" id="trapNote"></span>
+      </div>
+    </div>
+  </section>
+
+  <main class="shop">
+    <div class="applied-bar">
+      <div class="applied" id="applied" aria-label="Filters understood from your request"></div>
+      <div class="found">
+        <span class="mono" id="countFrom">1,074</span><span class="arrow">→</span><b class="mono" id="countTo">1,074</b>
+        <span class="found-label">products</span>
+        <span class="source" id="sourceTag">Local search</span>
+      </div>
+    </div>
+
+
+
+    <section class="compare" aria-labelledby="compareTitle">
+      <h2 class="compare-title" id="compareTitle">The intelligence behind the purchase</h2>
+      <div class="compare-body" id="compare"></div>
+    </section>
+
+    <div class="view-switch" id="tabs" role="tablist" aria-label="Whose answer to show">
+      <span class="vs-label">Showing</span>
+      <button class="vs is-active" id="tabOurs" role="tab" type="button">AgentX <span class="mono vs-score" id="tabOursScore"></span></button>
+      <button class="vs" id="tabBase" role="tab" type="button" disabled>Baseline <span class="mono vs-score" id="tabBaseScore"></span></button>
+    </div>
+
+    <section class="pdp" id="productStage" aria-label="Product"></section>
+
+    <section class="intel" id="intel" aria-label="Why this product was selected"></section>
+
+    <section class="more" aria-label="More products">
+      <div class="more-head">
+        <h2 id="moreTitle">More from URBANXY</h2>
+        <div class="arrows">
+          <button class="arrow-btn" id="moreLeft" type="button" aria-label="Scroll left">←</button>
+          <button class="arrow-btn" id="moreRight" type="button" aria-label="Scroll right">→</button>
+        </div>
+      </div>
+      <div class="track" id="moreTrack"></div>
+    </section>
+  </main>
+
+  <footer class="devbar" aria-label="Developer controls">
+    <span class="dev-label">Developer</span>
+    <label class="dev-field" title="Searches allowed beyond the first one">max_wasted_searches
+      <select id="maxWasted" aria-label="max wasted searches"><option>0</option><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option></select>
+    </label>
+    <button class="dev-btn" id="traceToggle" type="button" aria-expanded="false">Show raw trace</button>
+    <a class="dev-btn is-disabled" id="downloadLog" href="#" download>Download .jsonl</a>
+    <span class="dev-local">Runs locally · no API calls</span>
+  </footer>
+
+  <aside class="drawer" id="drawer" hidden aria-label="Raw trace">
+    <div class="drawer-head">
+      <h2>Raw trace</h2>
+      <span class="drawer-note">Word-by-word agent state and latency</span>
+      <button class="dev-btn" id="drawerClose" type="button">Close</button>
+    </div>
+    <div class="drawer-scroll">
+      <table class="trace">
+        <thead><tr><th>#</th><th>Word</th><th>Latency</th><th>Filters</th><th>State flags</th><th>Search</th><th>Candidates</th></tr></thead>
+        <tbody id="traceBody"></tbody>
+      </table>
+    </div>
+  </aside>
+
+  <script src="garments.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
