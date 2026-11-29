@@ -1,0 +1,3331 @@
+{
+ "intelligence": {
+  "request_id": "dev-0001",
+  "words": [
+   "hi,",
+   "I",
+   "want",
+   "Loomsy",
+   "navy",
+   "blue",
+   "casual",
+   "sneakers",
+   "within",
+   "forty",
+   "five",
+   "hundred,",
+   "size",
+   "7",
+   "if",
+   "you",
+   "have",
+   "it"
+  ],
+  "target": "P0086",
+  "steps": [
+   {
+    "session_id": "7ce53c7969c7",
+    "step": 1,
+    "word": "hi,",
+    "injected": false,
+    "word_role": "neutral",
+    "latency_ms": 0.018,
+    "slots": {
+     "category": null,
+     "colour": null,
+     "size": null,
+     "brand": null,
+     "max_price": null
+    },
+    "negated": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "changed_slots": [],
+    "overridden_slots": [],
+    "overrides_by_slot": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "fuse": {
+     "in_correction": false,
+     "pending_negation": false,
+     "in_unfinished_modifier": false,
+     "price_pending": false,
+     "in_closing_tail": false,
+     "ended_with_sentence_punct": false,
+     "slot_hint": null,
+     "lexical_reversal_cue": false,
+     "fuse_lit": false
+    },
+    "gate_status": "HOLDING",
+    "gate_reason": "HOLD: Gathering selective core slots before spending a remote search.",
+    "confidence": 0.0,
+    "commit": null,
+    "committed_id": null,
+    "searches_used": 0,
+    "wasted_searches": 0,
+    "max_wasted_searches": 2,
+    "max_total_searches": 3,
+    "searched_this_step": false,
+    "cache_hit_this_step": false,
+    "candidate_ids": [],
+    "candidate_count": 0,
+    "truncated": true
+   },
+   {
+    "session_id": "7ce53c7969c7",
+    "step": 2,
+    "word": "I",
+    "injected": false,
+    "word_role": "neutral",
+    "latency_ms": 0.008,
+    "slots": {
+     "category": null,
+     "colour": null,
+     "size": null,
+     "brand": null,
+     "max_price": null
+    },
+    "negated": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "changed_slots": [],
+    "overridden_slots": [],
+    "overrides_by_slot": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "fuse": {
+     "in_correction": false,
+     "pending_negation": false,
+     "in_unfinished_modifier": false,
+     "price_pending": false,
+     "in_closing_tail": false,
+     "ended_with_sentence_punct": false,
+     "slot_hint": null,
+     "lexical_reversal_cue": false,
+     "fuse_lit": false
+    },
+    "gate_status": "HOLDING",
+    "gate_reason": "HOLD: Gathering selective core slots before spending a remote search.",
+    "confidence": 0.0,
+    "commit": null,
+    "committed_id": null,
+    "searches_used": 0,
+    "wasted_searches": 0,
+    "max_wasted_searches": 2,
+    "max_total_searches": 3,
+    "searched_this_step": false,
+    "cache_hit_this_step": false,
+    "candidate_ids": [],
+    "candidate_count": 0,
+    "truncated": true
+   },
+   {
+    "session_id": "7ce53c7969c7",
+    "step": 3,
+    "word": "want",
+    "injected": false,
+    "word_role": "neutral",
+    "latency_ms": 0.007,
+    "slots": {
+     "category": null,
+     "colour": null,
+     "size": null,
+     "brand": null,
+     "max_price": null
+    },
+    "negated": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "changed_slots": [],
+    "overridden_slots": [],
+    "overrides_by_slot": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "fuse": {
+     "in_correction": false,
+     "pending_negation": false,
+     "in_unfinished_modifier": false,
+     "price_pending": false,
+     "in_closing_tail": false,
+     "ended_with_sentence_punct": false,
+     "slot_hint": null,
+     "lexical_reversal_cue": false,
+     "fuse_lit": false
+    },
+    "gate_status": "HOLDING",
+    "gate_reason": "HOLD: Gathering selective core slots before spending a remote search.",
+    "confidence": 0.0,
+    "commit": null,
+    "committed_id": null,
+    "searches_used": 0,
+    "wasted_searches": 0,
+    "max_wasted_searches": 2,
+    "max_total_searches": 3,
+    "searched_this_step": false,
+    "cache_hit_this_step": false,
+    "candidate_ids": [],
+    "candidate_count": 0,
+    "truncated": true
+   },
+   {
+    "session_id": "7ce53c7969c7",
+    "step": 4,
+    "word": "Loomsy",
+    "injected": false,
+    "word_role": "slot",
+    "latency_ms": 0.007,
+    "slots": {
+     "category": null,
+     "colour": null,
+     "size": null,
+     "brand": "Loomsy",
+     "max_price": null
+    },
+    "negated": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "changed_slots": [
+     "brand"
+    ],
+    "overridden_slots": [],
+    "overrides_by_slot": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "fuse": {
+     "in_correction": false,
+     "pending_negation": false,
+     "in_unfinished_modifier": false,
+     "price_pending": false,
+     "in_closing_tail": false,
+     "ended_with_sentence_punct": false,
+     "slot_hint": null,
+     "lexical_reversal_cue": false,
+     "fuse_lit": false
+    },
+    "gate_status": "HOLDING",
+    "gate_reason": "HOLD: Gathering selective core slots before spending a remote search.",
+    "confidence": 0.0,
+    "commit": null,
+    "committed_id": null,
+    "searches_used": 0,
+    "wasted_searches": 0,
+    "max_wasted_searches": 2,
+    "max_total_searches": 3,
+    "searched_this_step": false,
+    "cache_hit_this_step": false,
+    "candidate_ids": [],
+    "candidate_count": 0,
+    "truncated": true
+   },
+   {
+    "session_id": "7ce53c7969c7",
+    "step": 5,
+    "word": "navy",
+    "injected": false,
+    "word_role": "slot",
+    "latency_ms": 0.007,
+    "slots": {
+     "category": null,
+     "colour": "navy",
+     "size": null,
+     "brand": "Loomsy",
+     "max_price": null
+    },
+    "negated": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "changed_slots": [
+     "colour"
+    ],
+    "overridden_slots": [],
+    "overrides_by_slot": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "fuse": {
+     "in_correction": false,
+     "pending_negation": false,
+     "in_unfinished_modifier": false,
+     "price_pending": false,
+     "in_closing_tail": false,
+     "ended_with_sentence_punct": false,
+     "slot_hint": null,
+     "lexical_reversal_cue": false,
+     "fuse_lit": false
+    },
+    "gate_status": "HOLDING",
+    "gate_reason": "HOLD: Gathering selective core slots before spending a remote search.",
+    "confidence": 0.0,
+    "commit": null,
+    "committed_id": null,
+    "searches_used": 0,
+    "wasted_searches": 0,
+    "max_wasted_searches": 2,
+    "max_total_searches": 3,
+    "searched_this_step": false,
+    "cache_hit_this_step": false,
+    "candidate_ids": [],
+    "candidate_count": 0,
+    "truncated": true
+   },
+   {
+    "session_id": "7ce53c7969c7",
+    "step": 6,
+    "word": "blue",
+    "injected": false,
+    "word_role": "neutral",
+    "latency_ms": 0.006,
+    "slots": {
+     "category": null,
+     "colour": "navy",
+     "size": null,
+     "brand": "Loomsy",
+     "max_price": null
+    },
+    "negated": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "changed_slots": [],
+    "overridden_slots": [],
+    "overrides_by_slot": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "fuse": {
+     "in_correction": false,
+     "pending_negation": false,
+     "in_unfinished_modifier": false,
+     "price_pending": false,
+     "in_closing_tail": false,
+     "ended_with_sentence_punct": false,
+     "slot_hint": null,
+     "lexical_reversal_cue": false,
+     "fuse_lit": false
+    },
+    "gate_status": "HOLDING",
+    "gate_reason": "HOLD: Gathering selective core slots before spending a remote search.",
+    "confidence": 0.0,
+    "commit": null,
+    "committed_id": null,
+    "searches_used": 0,
+    "wasted_searches": 0,
+    "max_wasted_searches": 2,
+    "max_total_searches": 3,
+    "searched_this_step": false,
+    "cache_hit_this_step": false,
+    "candidate_ids": [],
+    "candidate_count": 0,
+    "truncated": true
+   },
+   {
+    "session_id": "7ce53c7969c7",
+    "step": 7,
+    "word": "casual",
+    "injected": false,
+    "word_role": "modifier",
+    "latency_ms": 0.005,
+    "slots": {
+     "category": null,
+     "colour": "navy",
+     "size": null,
+     "brand": "Loomsy",
+     "max_price": null
+    },
+    "negated": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "changed_slots": [],
+    "overridden_slots": [],
+    "overrides_by_slot": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "fuse": {
+     "in_correction": false,
+     "pending_negation": false,
+     "in_unfinished_modifier": true,
+     "price_pending": false,
+     "in_closing_tail": false,
+     "ended_with_sentence_punct": false,
+     "slot_hint": null,
+     "lexical_reversal_cue": false,
+     "fuse_lit": true
+    },
+    "gate_status": "HOLDING",
+    "gate_reason": "HOLD: Unfinished modifier (multi-word modifier) — waiting for next token.",
+    "confidence": 0.0,
+    "commit": null,
+    "committed_id": null,
+    "searches_used": 0,
+    "wasted_searches": 0,
+    "max_wasted_searches": 2,
+    "max_total_searches": 3,
+    "searched_this_step": false,
+    "cache_hit_this_step": false,
+    "candidate_ids": [],
+    "candidate_count": 0,
+    "truncated": true
+   },
+   {
+    "session_id": "7ce53c7969c7",
+    "step": 8,
+    "word": "sneakers",
+    "injected": false,
+    "word_role": "slot",
+    "latency_ms": 0.005,
+    "slots": {
+     "category": "sneakers",
+     "colour": "navy",
+     "size": null,
+     "brand": "Loomsy",
+     "max_price": null
+    },
+    "negated": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "changed_slots": [
+     "category"
+    ],
+    "overridden_slots": [],
+    "overrides_by_slot": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "fuse": {
+     "in_correction": false,
+     "pending_negation": false,
+     "in_unfinished_modifier": false,
+     "price_pending": false,
+     "in_closing_tail": false,
+     "ended_with_sentence_punct": false,
+     "slot_hint": null,
+     "lexical_reversal_cue": false,
+     "fuse_lit": false
+    },
+    "gate_status": "HOLDING",
+    "gate_reason": "HOLD: Gathering selective core slots before spending a remote search.",
+    "confidence": 0.0,
+    "commit": null,
+    "committed_id": null,
+    "searches_used": 0,
+    "wasted_searches": 0,
+    "max_wasted_searches": 2,
+    "max_total_searches": 3,
+    "searched_this_step": false,
+    "cache_hit_this_step": false,
+    "candidate_ids": [],
+    "candidate_count": 0,
+    "truncated": true
+   },
+   {
+    "session_id": "7ce53c7969c7",
+    "step": 9,
+    "word": "within",
+    "injected": false,
+    "word_role": "modifier",
+    "latency_ms": 0.003,
+    "slots": {
+     "category": "sneakers",
+     "colour": "navy",
+     "size": null,
+     "brand": "Loomsy",
+     "max_price": null
+    },
+    "negated": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "changed_slots": [],
+    "overridden_slots": [],
+    "overrides_by_slot": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "fuse": {
+     "in_correction": false,
+     "pending_negation": false,
+     "in_unfinished_modifier": true,
+     "price_pending": true,
+     "in_closing_tail": false,
+     "ended_with_sentence_punct": false,
+     "slot_hint": null,
+     "lexical_reversal_cue": false,
+     "fuse_lit": true
+    },
+    "gate_status": "HOLDING",
+    "gate_reason": "HOLD: Budget/price phrase open — waiting for number completion.",
+    "confidence": 0.0,
+    "commit": null,
+    "committed_id": null,
+    "searches_used": 0,
+    "wasted_searches": 0,
+    "max_wasted_searches": 2,
+    "max_total_searches": 3,
+    "searched_this_step": false,
+    "cache_hit_this_step": false,
+    "candidate_ids": [],
+    "candidate_count": 0,
+    "truncated": true
+   },
+   {
+    "session_id": "7ce53c7969c7",
+    "step": 10,
+    "word": "forty",
+    "injected": false,
+    "word_role": "modifier",
+    "latency_ms": 0.006,
+    "slots": {
+     "category": "sneakers",
+     "colour": "navy",
+     "size": null,
+     "brand": "Loomsy",
+     "max_price": null
+    },
+    "negated": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "changed_slots": [],
+    "overridden_slots": [],
+    "overrides_by_slot": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "fuse": {
+     "in_correction": false,
+     "pending_negation": false,
+     "in_unfinished_modifier": true,
+     "price_pending": true,
+     "in_closing_tail": false,
+     "ended_with_sentence_punct": false,
+     "slot_hint": null,
+     "lexical_reversal_cue": false,
+     "fuse_lit": true
+    },
+    "gate_status": "HOLDING",
+    "gate_reason": "HOLD: Budget/price phrase open — waiting for number completion.",
+    "confidence": 0.0,
+    "commit": null,
+    "committed_id": null,
+    "searches_used": 0,
+    "wasted_searches": 0,
+    "max_wasted_searches": 2,
+    "max_total_searches": 3,
+    "searched_this_step": false,
+    "cache_hit_this_step": false,
+    "candidate_ids": [],
+    "candidate_count": 0,
+    "truncated": true
+   },
+   {
+    "session_id": "7ce53c7969c7",
+    "step": 11,
+    "word": "five",
+    "injected": false,
+    "word_role": "modifier",
+    "latency_ms": 0.005,
+    "slots": {
+     "category": "sneakers",
+     "colour": "navy",
+     "size": null,
+     "brand": "Loomsy",
+     "max_price": null
+    },
+    "negated": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "changed_slots": [],
+    "overridden_slots": [],
+    "overrides_by_slot": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "fuse": {
+     "in_correction": false,
+     "pending_negation": false,
+     "in_unfinished_modifier": true,
+     "price_pending": true,
+     "in_closing_tail": false,
+     "ended_with_sentence_punct": false,
+     "slot_hint": null,
+     "lexical_reversal_cue": false,
+     "fuse_lit": true
+    },
+    "gate_status": "HOLDING",
+    "gate_reason": "HOLD: Budget/price phrase open — waiting for number completion.",
+    "confidence": 0.0,
+    "commit": null,
+    "committed_id": null,
+    "searches_used": 0,
+    "wasted_searches": 0,
+    "max_wasted_searches": 2,
+    "max_total_searches": 3,
+    "searched_this_step": false,
+    "cache_hit_this_step": false,
+    "candidate_ids": [],
+    "candidate_count": 0,
+    "truncated": true
+   },
+   {
+    "session_id": "7ce53c7969c7",
+    "step": 12,
+    "word": "hundred,",
+    "injected": false,
+    "word_role": "slot",
+    "latency_ms": 0.267,
+    "slots": {
+     "category": "sneakers",
+     "colour": "navy",
+     "size": null,
+     "brand": "Loomsy",
+     "max_price": 4500
+    },
+    "negated": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "changed_slots": [
+     "max_price"
+    ],
+    "overridden_slots": [],
+    "overrides_by_slot": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "fuse": {
+     "in_correction": false,
+     "pending_negation": false,
+     "in_unfinished_modifier": false,
+     "price_pending": false,
+     "in_closing_tail": false,
+     "ended_with_sentence_punct": false,
+     "slot_hint": null,
+     "lexical_reversal_cue": false,
+     "fuse_lit": false
+    },
+    "gate_status": "HOLDING",
+    "gate_reason": "HOLD: 5 candidates match current search pool — waiting for disambiguating slot.",
+    "confidence": 0.2,
+    "commit": null,
+    "committed_id": null,
+    "searches_used": 1,
+    "wasted_searches": 0,
+    "max_wasted_searches": 2,
+    "max_total_searches": 3,
+    "searched_this_step": true,
+    "cache_hit_this_step": false,
+    "candidate_ids": [
+     "P0086",
+     "P0087",
+     "P0088",
+     "P0089",
+     "P0090"
+    ],
+    "candidate_count": 5,
+    "truncated": false
+   },
+   {
+    "session_id": "7ce53c7969c7",
+    "step": 13,
+    "word": "size",
+    "injected": false,
+    "word_role": "modifier",
+    "latency_ms": 0.031,
+    "slots": {
+     "category": "sneakers",
+     "colour": "navy",
+     "size": null,
+     "brand": "Loomsy",
+     "max_price": 4500
+    },
+    "negated": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "changed_slots": [],
+    "overridden_slots": [],
+    "overrides_by_slot": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "fuse": {
+     "in_correction": false,
+     "pending_negation": false,
+     "in_unfinished_modifier": true,
+     "price_pending": false,
+     "in_closing_tail": false,
+     "ended_with_sentence_punct": false,
+     "slot_hint": "size",
+     "lexical_reversal_cue": false,
+     "fuse_lit": true
+    },
+    "gate_status": "HOLDING",
+    "gate_reason": "HOLD: Unfinished modifier (size) — waiting for next token.",
+    "confidence": 0.2,
+    "commit": null,
+    "committed_id": null,
+    "searches_used": 1,
+    "wasted_searches": 0,
+    "max_wasted_searches": 2,
+    "max_total_searches": 3,
+    "searched_this_step": false,
+    "cache_hit_this_step": true,
+    "candidate_ids": [
+     "P0086",
+     "P0087",
+     "P0088",
+     "P0089",
+     "P0090"
+    ],
+    "candidate_count": 5,
+    "truncated": false
+   },
+   {
+    "session_id": "7ce53c7969c7",
+    "step": 14,
+    "word": "7",
+    "injected": false,
+    "word_role": "slot",
+    "latency_ms": 0.024,
+    "slots": {
+     "category": "sneakers",
+     "colour": "navy",
+     "size": "7",
+     "brand": "Loomsy",
+     "max_price": 4500
+    },
+    "negated": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "changed_slots": [
+     "size"
+    ],
+    "overridden_slots": [],
+    "overrides_by_slot": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "fuse": {
+     "in_correction": false,
+     "pending_negation": false,
+     "in_unfinished_modifier": false,
+     "price_pending": false,
+     "in_closing_tail": false,
+     "ended_with_sentence_punct": false,
+     "slot_hint": null,
+     "lexical_reversal_cue": false,
+     "fuse_lit": false
+    },
+    "gate_status": "ARMED",
+    "gate_reason": "ARMED (P0086): 1 unique candidate — holding Gate until closing tail confirms no late reversal.",
+    "confidence": 0.82,
+    "commit": null,
+    "committed_id": null,
+    "searches_used": 1,
+    "wasted_searches": 0,
+    "max_wasted_searches": 2,
+    "max_total_searches": 3,
+    "searched_this_step": false,
+    "cache_hit_this_step": true,
+    "candidate_ids": [
+     "P0086"
+    ],
+    "candidate_count": 1,
+    "truncated": false
+   },
+   {
+    "session_id": "7ce53c7969c7",
+    "step": 15,
+    "word": "if",
+    "injected": false,
+    "word_role": "neutral",
+    "latency_ms": 0.019,
+    "slots": {
+     "category": "sneakers",
+     "colour": "navy",
+     "size": "7",
+     "brand": "Loomsy",
+     "max_price": 4500
+    },
+    "negated": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "changed_slots": [],
+    "overridden_slots": [],
+    "overrides_by_slot": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "fuse": {
+     "in_correction": false,
+     "pending_negation": false,
+     "in_unfinished_modifier": false,
+     "price_pending": false,
+     "in_closing_tail": false,
+     "ended_with_sentence_punct": false,
+     "slot_hint": null,
+     "lexical_reversal_cue": false,
+     "fuse_lit": false
+    },
+    "gate_status": "ARMED",
+    "gate_reason": "ARMED (P0086): 1 unique candidate — holding Gate until closing tail confirms no late reversal.",
+    "confidence": 0.82,
+    "commit": null,
+    "committed_id": null,
+    "searches_used": 1,
+    "wasted_searches": 0,
+    "max_wasted_searches": 2,
+    "max_total_searches": 3,
+    "searched_this_step": false,
+    "cache_hit_this_step": true,
+    "candidate_ids": [
+     "P0086"
+    ],
+    "candidate_count": 1,
+    "truncated": false
+   },
+   {
+    "session_id": "7ce53c7969c7",
+    "step": 16,
+    "word": "you",
+    "injected": false,
+    "word_role": "commit",
+    "latency_ms": 0.017,
+    "slots": {
+     "category": "sneakers",
+     "colour": "navy",
+     "size": "7",
+     "brand": "Loomsy",
+     "max_price": 4500
+    },
+    "negated": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "changed_slots": [],
+    "overridden_slots": [],
+    "overrides_by_slot": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "fuse": {
+     "in_correction": false,
+     "pending_negation": false,
+     "in_unfinished_modifier": false,
+     "price_pending": false,
+     "in_closing_tail": true,
+     "ended_with_sentence_punct": false,
+     "slot_hint": null,
+     "lexical_reversal_cue": false,
+     "fuse_lit": false
+    },
+    "gate_status": "COMMITTED EARLY",
+    "gate_reason": "FIRE: Unique non-truncated match (P0086) + closing tail confirmed — committing early.",
+    "confidence": 0.95,
+    "commit": "P0086",
+    "committed_id": "P0086",
+    "searches_used": 1,
+    "wasted_searches": 0,
+    "max_wasted_searches": 2,
+    "max_total_searches": 3,
+    "searched_this_step": false,
+    "cache_hit_this_step": true,
+    "candidate_ids": [
+     "P0086"
+    ],
+    "candidate_count": 1,
+    "truncated": false
+   },
+   {
+    "session_id": "7ce53c7969c7",
+    "step": 17,
+    "word": "have",
+    "injected": false,
+    "word_role": "closing",
+    "latency_ms": 0.02,
+    "slots": {
+     "category": "sneakers",
+     "colour": "navy",
+     "size": "7",
+     "brand": "Loomsy",
+     "max_price": 4500
+    },
+    "negated": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "changed_slots": [],
+    "overridden_slots": [],
+    "overrides_by_slot": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "fuse": {
+     "in_correction": false,
+     "pending_negation": false,
+     "in_unfinished_modifier": false,
+     "price_pending": false,
+     "in_closing_tail": true,
+     "ended_with_sentence_punct": false,
+     "slot_hint": null,
+     "lexical_reversal_cue": false,
+     "fuse_lit": false
+    },
+    "gate_status": "COMMITTED EARLY",
+    "gate_reason": "LOCKED (P0086): Early commit emitted — monitoring trailing words.",
+    "confidence": 0.95,
+    "commit": null,
+    "committed_id": "P0086",
+    "searches_used": 1,
+    "wasted_searches": 0,
+    "max_wasted_searches": 2,
+    "max_total_searches": 3,
+    "searched_this_step": false,
+    "cache_hit_this_step": true,
+    "candidate_ids": [
+     "P0086"
+    ],
+    "candidate_count": 1,
+    "truncated": false
+   },
+   {
+    "session_id": "7ce53c7969c7",
+    "step": 18,
+    "word": "it",
+    "injected": false,
+    "word_role": "closing",
+    "latency_ms": 0.018,
+    "slots": {
+     "category": "sneakers",
+     "colour": "navy",
+     "size": "7",
+     "brand": "Loomsy",
+     "max_price": 4500
+    },
+    "negated": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "changed_slots": [],
+    "overridden_slots": [],
+    "overrides_by_slot": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "fuse": {
+     "in_correction": false,
+     "pending_negation": false,
+     "in_unfinished_modifier": false,
+     "price_pending": false,
+     "in_closing_tail": true,
+     "ended_with_sentence_punct": false,
+     "slot_hint": null,
+     "lexical_reversal_cue": false,
+     "fuse_lit": false
+    },
+    "gate_status": "COMMITTED EARLY",
+    "gate_reason": "LOCKED (P0086): Early commit emitted — monitoring trailing words.",
+    "confidence": 0.95,
+    "commit": null,
+    "committed_id": "P0086",
+    "searches_used": 1,
+    "wasted_searches": 0,
+    "max_wasted_searches": 2,
+    "max_total_searches": 3,
+    "searched_this_step": false,
+    "cache_hit_this_step": true,
+    "candidate_ids": [
+     "P0086"
+    ],
+    "candidate_count": 1,
+    "truncated": false
+   }
+  ],
+  "finish": {
+   "session_id": "7ce53c7969c7",
+   "final_id": "P0086",
+   "product": {
+    "id": "P0086",
+    "product_id": "P0086",
+    "title": "Loomsy Suede 4 Sneakers, Navy",
+    "brand": "Loomsy",
+    "category": "sneakers",
+    "colour": "navy",
+    "size": "7",
+    "price": 4449,
+    "description": "Suede sneakers by Loomsy in navy. Clean lines that go with jeans or chinos.",
+    "x": -0.46287,
+    "y": 0.10746,
+    "sector_idx": 11
+   },
+   "target_id": "P0086",
+   "target_product": {
+    "id": "P0086",
+    "product_id": "P0086",
+    "title": "Loomsy Suede 4 Sneakers, Navy",
+    "brand": "Loomsy",
+    "category": "sneakers",
+    "colour": "navy",
+    "size": "7",
+    "price": 4449,
+    "description": "Suede sneakers by Loomsy in navy. Clean lines that go with jeans or chinos.",
+    "x": -0.46287,
+    "y": 0.10746,
+    "sector_idx": 11
+   },
+   "mutated": false,
+   "correct": true,
+   "wrong_commits": 0,
+   "early_words": 2,
+   "early_share": 0.1111,
+   "words_total": 18,
+   "searches_used": 1,
+   "wasted_searches": 0,
+   "finish_searched": false,
+   "finish_ms": 0.014,
+   "score": 46.7,
+   "final_slots": {
+    "category": "sneakers",
+    "colour": "navy",
+    "size": "7",
+    "brand": "Loomsy",
+    "max_price": 4500
+   },
+   "commits": [
+    [
+     16,
+     "P0086"
+    ]
+   ],
+   "baseline": {
+    "final_id": "P0086",
+    "product": {
+     "id": "P0086",
+     "product_id": "P0086",
+     "title": "Loomsy Suede 4 Sneakers, Navy",
+     "brand": "Loomsy",
+     "category": "sneakers",
+     "colour": "navy",
+     "size": "7",
+     "price": 4449,
+     "description": "Suede sneakers by Loomsy in navy. Clean lines that go with jeans or chinos.",
+     "x": -0.46287,
+     "y": 0.10746,
+     "sector_idx": 11
+    },
+    "correct": true,
+    "searches": 5,
+    "score": 32.0
+   }
+  },
+  "baseline": {
+   "final_id": "P0086",
+   "searches": 5,
+   "searches_during_words": []
+  },
+  "products": {
+   "P0090": {
+    "product_id": "P0090",
+    "title": "Loomsy Suede 4 Sneakers, Navy",
+    "brand": "Loomsy",
+    "category": "sneakers",
+    "colour": "navy",
+    "size": "11",
+    "price": 4449
+   },
+   "P0089": {
+    "product_id": "P0089",
+    "title": "Loomsy Suede 4 Sneakers, Navy",
+    "brand": "Loomsy",
+    "category": "sneakers",
+    "colour": "navy",
+    "size": "10",
+    "price": 4449
+   },
+   "P0086": {
+    "product_id": "P0086",
+    "title": "Loomsy Suede 4 Sneakers, Navy",
+    "brand": "Loomsy",
+    "category": "sneakers",
+    "colour": "navy",
+    "size": "7",
+    "price": 4449
+   },
+   "P0088": {
+    "product_id": "P0088",
+    "title": "Loomsy Suede 4 Sneakers, Navy",
+    "brand": "Loomsy",
+    "category": "sneakers",
+    "colour": "navy",
+    "size": "9",
+    "price": 4449
+   },
+   "P0087": {
+    "product_id": "P0087",
+    "title": "Loomsy Suede 4 Sneakers, Navy",
+    "brand": "Loomsy",
+    "category": "sneakers",
+    "colour": "navy",
+    "size": "8",
+    "price": 4449
+   }
+  }
+ },
+ "truth": {
+  "request_id": "custom-act4",
+  "words": [
+   "Find",
+   "me",
+   "black",
+   "Loomsy",
+   "sneakers",
+   "size",
+   "9,",
+   "no",
+   "wait,",
+   "white,",
+   "under",
+   "three",
+   "thousand",
+   "for",
+   "my",
+   "brother"
+  ],
+  "target": null,
+  "steps": [
+   {
+    "session_id": "a76368d03ea4",
+    "step": 1,
+    "word": "Find",
+    "injected": false,
+    "word_role": "neutral",
+    "latency_ms": 0.016,
+    "slots": {
+     "category": null,
+     "colour": null,
+     "size": null,
+     "brand": null,
+     "max_price": null
+    },
+    "negated": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "changed_slots": [],
+    "overridden_slots": [],
+    "overrides_by_slot": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "fuse": {
+     "in_correction": false,
+     "pending_negation": false,
+     "in_unfinished_modifier": false,
+     "price_pending": false,
+     "in_closing_tail": false,
+     "ended_with_sentence_punct": false,
+     "slot_hint": null,
+     "lexical_reversal_cue": false,
+     "fuse_lit": false
+    },
+    "gate_status": "HOLDING",
+    "gate_reason": "HOLD: Gathering selective core slots before spending a remote search.",
+    "confidence": 0.0,
+    "commit": null,
+    "committed_id": null,
+    "searches_used": 0,
+    "wasted_searches": 0,
+    "max_wasted_searches": 2,
+    "max_total_searches": 3,
+    "searched_this_step": false,
+    "cache_hit_this_step": false,
+    "candidate_ids": [],
+    "candidate_count": 0,
+    "truncated": true
+   },
+   {
+    "session_id": "a76368d03ea4",
+    "step": 2,
+    "word": "me",
+    "injected": false,
+    "word_role": "neutral",
+    "latency_ms": 0.008,
+    "slots": {
+     "category": null,
+     "colour": null,
+     "size": null,
+     "brand": null,
+     "max_price": null
+    },
+    "negated": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "changed_slots": [],
+    "overridden_slots": [],
+    "overrides_by_slot": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "fuse": {
+     "in_correction": false,
+     "pending_negation": false,
+     "in_unfinished_modifier": false,
+     "price_pending": false,
+     "in_closing_tail": false,
+     "ended_with_sentence_punct": false,
+     "slot_hint": null,
+     "lexical_reversal_cue": false,
+     "fuse_lit": false
+    },
+    "gate_status": "HOLDING",
+    "gate_reason": "HOLD: Gathering selective core slots before spending a remote search.",
+    "confidence": 0.0,
+    "commit": null,
+    "committed_id": null,
+    "searches_used": 0,
+    "wasted_searches": 0,
+    "max_wasted_searches": 2,
+    "max_total_searches": 3,
+    "searched_this_step": false,
+    "cache_hit_this_step": false,
+    "candidate_ids": [],
+    "candidate_count": 0,
+    "truncated": true
+   },
+   {
+    "session_id": "a76368d03ea4",
+    "step": 3,
+    "word": "black",
+    "injected": false,
+    "word_role": "slot",
+    "latency_ms": 0.008,
+    "slots": {
+     "category": null,
+     "colour": "black",
+     "size": null,
+     "brand": null,
+     "max_price": null
+    },
+    "negated": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "changed_slots": [
+     "colour"
+    ],
+    "overridden_slots": [],
+    "overrides_by_slot": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "fuse": {
+     "in_correction": false,
+     "pending_negation": false,
+     "in_unfinished_modifier": false,
+     "price_pending": false,
+     "in_closing_tail": false,
+     "ended_with_sentence_punct": false,
+     "slot_hint": null,
+     "lexical_reversal_cue": false,
+     "fuse_lit": false
+    },
+    "gate_status": "HOLDING",
+    "gate_reason": "HOLD: Gathering selective core slots before spending a remote search.",
+    "confidence": 0.0,
+    "commit": null,
+    "committed_id": null,
+    "searches_used": 0,
+    "wasted_searches": 0,
+    "max_wasted_searches": 2,
+    "max_total_searches": 3,
+    "searched_this_step": false,
+    "cache_hit_this_step": false,
+    "candidate_ids": [],
+    "candidate_count": 0,
+    "truncated": true
+   },
+   {
+    "session_id": "a76368d03ea4",
+    "step": 4,
+    "word": "Loomsy",
+    "injected": false,
+    "word_role": "slot",
+    "latency_ms": 0.006,
+    "slots": {
+     "category": null,
+     "colour": "black",
+     "size": null,
+     "brand": "Loomsy",
+     "max_price": null
+    },
+    "negated": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "changed_slots": [
+     "brand"
+    ],
+    "overridden_slots": [],
+    "overrides_by_slot": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "fuse": {
+     "in_correction": false,
+     "pending_negation": false,
+     "in_unfinished_modifier": false,
+     "price_pending": false,
+     "in_closing_tail": false,
+     "ended_with_sentence_punct": false,
+     "slot_hint": null,
+     "lexical_reversal_cue": false,
+     "fuse_lit": false
+    },
+    "gate_status": "HOLDING",
+    "gate_reason": "HOLD: Gathering selective core slots before spending a remote search.",
+    "confidence": 0.0,
+    "commit": null,
+    "committed_id": null,
+    "searches_used": 0,
+    "wasted_searches": 0,
+    "max_wasted_searches": 2,
+    "max_total_searches": 3,
+    "searched_this_step": false,
+    "cache_hit_this_step": false,
+    "candidate_ids": [],
+    "candidate_count": 0,
+    "truncated": true
+   },
+   {
+    "session_id": "a76368d03ea4",
+    "step": 5,
+    "word": "sneakers",
+    "injected": false,
+    "word_role": "slot",
+    "latency_ms": 0.007,
+    "slots": {
+     "category": "sneakers",
+     "colour": "black",
+     "size": null,
+     "brand": "Loomsy",
+     "max_price": null
+    },
+    "negated": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "changed_slots": [
+     "category"
+    ],
+    "overridden_slots": [],
+    "overrides_by_slot": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "fuse": {
+     "in_correction": false,
+     "pending_negation": false,
+     "in_unfinished_modifier": false,
+     "price_pending": false,
+     "in_closing_tail": false,
+     "ended_with_sentence_punct": false,
+     "slot_hint": null,
+     "lexical_reversal_cue": false,
+     "fuse_lit": false
+    },
+    "gate_status": "HOLDING",
+    "gate_reason": "HOLD: Gathering selective core slots before spending a remote search.",
+    "confidence": 0.0,
+    "commit": null,
+    "committed_id": null,
+    "searches_used": 0,
+    "wasted_searches": 0,
+    "max_wasted_searches": 2,
+    "max_total_searches": 3,
+    "searched_this_step": false,
+    "cache_hit_this_step": false,
+    "candidate_ids": [],
+    "candidate_count": 0,
+    "truncated": true
+   },
+   {
+    "session_id": "a76368d03ea4",
+    "step": 6,
+    "word": "size",
+    "injected": false,
+    "word_role": "modifier",
+    "latency_ms": 0.003,
+    "slots": {
+     "category": "sneakers",
+     "colour": "black",
+     "size": null,
+     "brand": "Loomsy",
+     "max_price": null
+    },
+    "negated": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "changed_slots": [],
+    "overridden_slots": [],
+    "overrides_by_slot": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "fuse": {
+     "in_correction": false,
+     "pending_negation": false,
+     "in_unfinished_modifier": true,
+     "price_pending": false,
+     "in_closing_tail": false,
+     "ended_with_sentence_punct": false,
+     "slot_hint": "size",
+     "lexical_reversal_cue": false,
+     "fuse_lit": true
+    },
+    "gate_status": "HOLDING",
+    "gate_reason": "HOLD: Unfinished modifier (size) — waiting for next token.",
+    "confidence": 0.0,
+    "commit": null,
+    "committed_id": null,
+    "searches_used": 0,
+    "wasted_searches": 0,
+    "max_wasted_searches": 2,
+    "max_total_searches": 3,
+    "searched_this_step": false,
+    "cache_hit_this_step": false,
+    "candidate_ids": [],
+    "candidate_count": 0,
+    "truncated": true
+   },
+   {
+    "session_id": "a76368d03ea4",
+    "step": 7,
+    "word": "9,",
+    "injected": false,
+    "word_role": "slot",
+    "latency_ms": 0.245,
+    "slots": {
+     "category": "sneakers",
+     "colour": "black",
+     "size": "9",
+     "brand": "Loomsy",
+     "max_price": null
+    },
+    "negated": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "changed_slots": [
+     "size"
+    ],
+    "overridden_slots": [],
+    "overrides_by_slot": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "fuse": {
+     "in_correction": false,
+     "pending_negation": false,
+     "in_unfinished_modifier": false,
+     "price_pending": false,
+     "in_closing_tail": false,
+     "ended_with_sentence_punct": false,
+     "slot_hint": null,
+     "lexical_reversal_cue": false,
+     "fuse_lit": false
+    },
+    "gate_status": "ARMED",
+    "gate_reason": "ARMED (P0113): 1 unique candidate — holding Gate until closing tail confirms no late reversal.",
+    "confidence": 0.82,
+    "commit": null,
+    "committed_id": null,
+    "searches_used": 1,
+    "wasted_searches": 0,
+    "max_wasted_searches": 2,
+    "max_total_searches": 3,
+    "searched_this_step": true,
+    "cache_hit_this_step": false,
+    "candidate_ids": [
+     "P0113"
+    ],
+    "candidate_count": 1,
+    "truncated": false
+   },
+   {
+    "session_id": "a76368d03ea4",
+    "step": 8,
+    "word": "no",
+    "injected": false,
+    "word_role": "reversal",
+    "latency_ms": 0.013,
+    "slots": {
+     "category": "sneakers",
+     "colour": "black",
+     "size": "9",
+     "brand": "Loomsy",
+     "max_price": null
+    },
+    "negated": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "changed_slots": [],
+    "overridden_slots": [],
+    "overrides_by_slot": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "fuse": {
+     "in_correction": false,
+     "pending_negation": false,
+     "in_unfinished_modifier": true,
+     "price_pending": false,
+     "in_closing_tail": false,
+     "ended_with_sentence_punct": false,
+     "slot_hint": null,
+     "lexical_reversal_cue": true,
+     "fuse_lit": true
+    },
+    "gate_status": "FUSE TRIPPED",
+    "gate_reason": "HOLD: Reversal/negation cue active — Commit Gate locked until override resolves.",
+    "confidence": 0.52,
+    "commit": null,
+    "committed_id": null,
+    "searches_used": 1,
+    "wasted_searches": 0,
+    "max_wasted_searches": 2,
+    "max_total_searches": 3,
+    "searched_this_step": false,
+    "cache_hit_this_step": true,
+    "candidate_ids": [
+     "P0113"
+    ],
+    "candidate_count": 1,
+    "truncated": false
+   },
+   {
+    "session_id": "a76368d03ea4",
+    "step": 9,
+    "word": "wait,",
+    "injected": false,
+    "word_role": "reversal",
+    "latency_ms": 0.011,
+    "slots": {
+     "category": "sneakers",
+     "colour": "black",
+     "size": "9",
+     "brand": "Loomsy",
+     "max_price": null
+    },
+    "negated": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "changed_slots": [],
+    "overridden_slots": [],
+    "overrides_by_slot": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "fuse": {
+     "in_correction": true,
+     "pending_negation": false,
+     "in_unfinished_modifier": false,
+     "price_pending": false,
+     "in_closing_tail": false,
+     "ended_with_sentence_punct": false,
+     "slot_hint": null,
+     "lexical_reversal_cue": true,
+     "fuse_lit": true
+    },
+    "gate_status": "FUSE TRIPPED",
+    "gate_reason": "HOLD: Reversal/negation cue active — Commit Gate locked until override resolves.",
+    "confidence": 0.0,
+    "commit": null,
+    "committed_id": null,
+    "searches_used": 1,
+    "wasted_searches": 0,
+    "max_wasted_searches": 2,
+    "max_total_searches": 3,
+    "searched_this_step": false,
+    "cache_hit_this_step": true,
+    "candidate_ids": [
+     "P0113"
+    ],
+    "candidate_count": 1,
+    "truncated": false
+   },
+   {
+    "session_id": "a76368d03ea4",
+    "step": 10,
+    "word": "white,",
+    "injected": false,
+    "word_role": "reversal",
+    "latency_ms": 0.238,
+    "slots": {
+     "category": "sneakers",
+     "colour": "white",
+     "size": "9",
+     "brand": "Loomsy",
+     "max_price": null
+    },
+    "negated": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "changed_slots": [
+     "colour"
+    ],
+    "overridden_slots": [
+     {
+      "slot": "colour",
+      "old_val": "black",
+      "new_val": "white",
+      "step": 10,
+      "word": "white,"
+     }
+    ],
+    "overrides_by_slot": {
+     "category": [],
+     "colour": [
+      {
+       "slot": "colour",
+       "old_val": "black",
+       "new_val": "white",
+       "step": 10,
+       "word": "white,"
+      }
+     ],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "fuse": {
+     "in_correction": false,
+     "pending_negation": false,
+     "in_unfinished_modifier": false,
+     "price_pending": false,
+     "in_closing_tail": false,
+     "ended_with_sentence_punct": false,
+     "slot_hint": null,
+     "lexical_reversal_cue": false,
+     "fuse_lit": false
+    },
+    "gate_status": "ARMED",
+    "gate_reason": "ARMED (P0083): 1 unique candidate — holding Gate until closing tail confirms no late reversal.",
+    "confidence": 0.82,
+    "commit": null,
+    "committed_id": null,
+    "searches_used": 2,
+    "wasted_searches": 1,
+    "max_wasted_searches": 2,
+    "max_total_searches": 3,
+    "searched_this_step": true,
+    "cache_hit_this_step": false,
+    "candidate_ids": [
+     "P0083"
+    ],
+    "candidate_count": 1,
+    "truncated": false
+   },
+   {
+    "session_id": "a76368d03ea4",
+    "step": 11,
+    "word": "under",
+    "injected": false,
+    "word_role": "modifier",
+    "latency_ms": 0.012,
+    "slots": {
+     "category": "sneakers",
+     "colour": "white",
+     "size": "9",
+     "brand": "Loomsy",
+     "max_price": null
+    },
+    "negated": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "changed_slots": [],
+    "overridden_slots": [],
+    "overrides_by_slot": {
+     "category": [],
+     "colour": [
+      {
+       "slot": "colour",
+       "old_val": "black",
+       "new_val": "white",
+       "step": 10,
+       "word": "white,"
+      }
+     ],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "fuse": {
+     "in_correction": false,
+     "pending_negation": false,
+     "in_unfinished_modifier": true,
+     "price_pending": true,
+     "in_closing_tail": false,
+     "ended_with_sentence_punct": false,
+     "slot_hint": null,
+     "lexical_reversal_cue": false,
+     "fuse_lit": true
+    },
+    "gate_status": "HOLDING",
+    "gate_reason": "HOLD: Budget/price phrase open — waiting for number completion.",
+    "confidence": 0.52,
+    "commit": null,
+    "committed_id": null,
+    "searches_used": 2,
+    "wasted_searches": 1,
+    "max_wasted_searches": 2,
+    "max_total_searches": 3,
+    "searched_this_step": false,
+    "cache_hit_this_step": true,
+    "candidate_ids": [
+     "P0083"
+    ],
+    "candidate_count": 1,
+    "truncated": false
+   },
+   {
+    "session_id": "a76368d03ea4",
+    "step": 12,
+    "word": "three",
+    "injected": false,
+    "word_role": "modifier",
+    "latency_ms": 0.013,
+    "slots": {
+     "category": "sneakers",
+     "colour": "white",
+     "size": "9",
+     "brand": "Loomsy",
+     "max_price": null
+    },
+    "negated": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "changed_slots": [],
+    "overridden_slots": [],
+    "overrides_by_slot": {
+     "category": [],
+     "colour": [
+      {
+       "slot": "colour",
+       "old_val": "black",
+       "new_val": "white",
+       "step": 10,
+       "word": "white,"
+      }
+     ],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "fuse": {
+     "in_correction": false,
+     "pending_negation": false,
+     "in_unfinished_modifier": true,
+     "price_pending": true,
+     "in_closing_tail": false,
+     "ended_with_sentence_punct": false,
+     "slot_hint": null,
+     "lexical_reversal_cue": false,
+     "fuse_lit": true
+    },
+    "gate_status": "HOLDING",
+    "gate_reason": "HOLD: Budget/price phrase open — waiting for number completion.",
+    "confidence": 0.52,
+    "commit": null,
+    "committed_id": null,
+    "searches_used": 2,
+    "wasted_searches": 1,
+    "max_wasted_searches": 2,
+    "max_total_searches": 3,
+    "searched_this_step": false,
+    "cache_hit_this_step": true,
+    "candidate_ids": [
+     "P0083"
+    ],
+    "candidate_count": 1,
+    "truncated": false
+   },
+   {
+    "session_id": "a76368d03ea4",
+    "step": 13,
+    "word": "thousand",
+    "injected": false,
+    "word_role": "modifier",
+    "latency_ms": 0.015,
+    "slots": {
+     "category": "sneakers",
+     "colour": "white",
+     "size": "9",
+     "brand": "Loomsy",
+     "max_price": 3000
+    },
+    "negated": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "changed_slots": [
+     "max_price"
+    ],
+    "overridden_slots": [],
+    "overrides_by_slot": {
+     "category": [],
+     "colour": [
+      {
+       "slot": "colour",
+       "old_val": "black",
+       "new_val": "white",
+       "step": 10,
+       "word": "white,"
+      }
+     ],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "fuse": {
+     "in_correction": false,
+     "pending_negation": false,
+     "in_unfinished_modifier": true,
+     "price_pending": true,
+     "in_closing_tail": false,
+     "ended_with_sentence_punct": false,
+     "slot_hint": null,
+     "lexical_reversal_cue": false,
+     "fuse_lit": true
+    },
+    "gate_status": "HOLDING",
+    "gate_reason": "HOLD: Budget/price phrase open — waiting for number completion.",
+    "confidence": 0.52,
+    "commit": null,
+    "committed_id": null,
+    "searches_used": 2,
+    "wasted_searches": 1,
+    "max_wasted_searches": 2,
+    "max_total_searches": 3,
+    "searched_this_step": false,
+    "cache_hit_this_step": true,
+    "candidate_ids": [
+     "P0083"
+    ],
+    "candidate_count": 1,
+    "truncated": false
+   },
+   {
+    "session_id": "a76368d03ea4",
+    "step": 14,
+    "word": "for",
+    "injected": false,
+    "word_role": "commit",
+    "latency_ms": 0.015,
+    "slots": {
+     "category": "sneakers",
+     "colour": "white",
+     "size": "9",
+     "brand": "Loomsy",
+     "max_price": 3000
+    },
+    "negated": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "changed_slots": [],
+    "overridden_slots": [],
+    "overrides_by_slot": {
+     "category": [],
+     "colour": [
+      {
+       "slot": "colour",
+       "old_val": "black",
+       "new_val": "white",
+       "step": 10,
+       "word": "white,"
+      }
+     ],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "fuse": {
+     "in_correction": false,
+     "pending_negation": false,
+     "in_unfinished_modifier": false,
+     "price_pending": false,
+     "in_closing_tail": true,
+     "ended_with_sentence_punct": false,
+     "slot_hint": null,
+     "lexical_reversal_cue": false,
+     "fuse_lit": false
+    },
+    "gate_status": "COMMITTED EARLY",
+    "gate_reason": "FIRE: Unique non-truncated match (P0083) + closing tail confirmed — committing early.",
+    "confidence": 0.95,
+    "commit": "P0083",
+    "committed_id": "P0083",
+    "searches_used": 2,
+    "wasted_searches": 1,
+    "max_wasted_searches": 2,
+    "max_total_searches": 3,
+    "searched_this_step": false,
+    "cache_hit_this_step": true,
+    "candidate_ids": [
+     "P0083"
+    ],
+    "candidate_count": 1,
+    "truncated": false
+   },
+   {
+    "session_id": "a76368d03ea4",
+    "step": 15,
+    "word": "my",
+    "injected": false,
+    "word_role": "closing",
+    "latency_ms": 0.013,
+    "slots": {
+     "category": "sneakers",
+     "colour": "white",
+     "size": "9",
+     "brand": "Loomsy",
+     "max_price": 3000
+    },
+    "negated": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "changed_slots": [],
+    "overridden_slots": [],
+    "overrides_by_slot": {
+     "category": [],
+     "colour": [
+      {
+       "slot": "colour",
+       "old_val": "black",
+       "new_val": "white",
+       "step": 10,
+       "word": "white,"
+      }
+     ],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "fuse": {
+     "in_correction": false,
+     "pending_negation": false,
+     "in_unfinished_modifier": false,
+     "price_pending": false,
+     "in_closing_tail": true,
+     "ended_with_sentence_punct": false,
+     "slot_hint": null,
+     "lexical_reversal_cue": false,
+     "fuse_lit": false
+    },
+    "gate_status": "COMMITTED EARLY",
+    "gate_reason": "LOCKED (P0083): Early commit emitted — monitoring trailing words.",
+    "confidence": 0.95,
+    "commit": null,
+    "committed_id": "P0083",
+    "searches_used": 2,
+    "wasted_searches": 1,
+    "max_wasted_searches": 2,
+    "max_total_searches": 3,
+    "searched_this_step": false,
+    "cache_hit_this_step": true,
+    "candidate_ids": [
+     "P0083"
+    ],
+    "candidate_count": 1,
+    "truncated": false
+   },
+   {
+    "session_id": "a76368d03ea4",
+    "step": 16,
+    "word": "brother",
+    "injected": false,
+    "word_role": "closing",
+    "latency_ms": 0.015,
+    "slots": {
+     "category": "sneakers",
+     "colour": "white",
+     "size": "9",
+     "brand": "Loomsy",
+     "max_price": 3000
+    },
+    "negated": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "changed_slots": [],
+    "overridden_slots": [],
+    "overrides_by_slot": {
+     "category": [],
+     "colour": [
+      {
+       "slot": "colour",
+       "old_val": "black",
+       "new_val": "white",
+       "step": 10,
+       "word": "white,"
+      }
+     ],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "fuse": {
+     "in_correction": false,
+     "pending_negation": false,
+     "in_unfinished_modifier": false,
+     "price_pending": false,
+     "in_closing_tail": true,
+     "ended_with_sentence_punct": false,
+     "slot_hint": null,
+     "lexical_reversal_cue": false,
+     "fuse_lit": false
+    },
+    "gate_status": "COMMITTED EARLY",
+    "gate_reason": "LOCKED (P0083): Early commit emitted — monitoring trailing words.",
+    "confidence": 0.95,
+    "commit": null,
+    "committed_id": "P0083",
+    "searches_used": 2,
+    "wasted_searches": 1,
+    "max_wasted_searches": 2,
+    "max_total_searches": 3,
+    "searched_this_step": false,
+    "cache_hit_this_step": true,
+    "candidate_ids": [
+     "P0083"
+    ],
+    "candidate_count": 1,
+    "truncated": false
+   }
+  ],
+  "finish": {
+   "session_id": "a76368d03ea4",
+   "final_id": "P0083",
+   "product": {
+    "id": "P0083",
+    "product_id": "P0083",
+    "title": "Loomsy Street Sneakers, White",
+    "brand": "Loomsy",
+    "category": "sneakers",
+    "colour": "white",
+    "size": "9",
+    "price": 2899,
+    "description": "Street sneakers by Loomsy in white. Everyday low-top for college and weekends.",
+    "x": -0.44066,
+    "y": 0.05893,
+    "sector_idx": 11
+   },
+   "target_id": null,
+   "target_product": null,
+   "mutated": false,
+   "correct": true,
+   "wrong_commits": 0,
+   "early_words": 2,
+   "early_share": 0.125,
+   "words_total": 16,
+   "searches_used": 2,
+   "wasted_searches": 1,
+   "finish_searched": false,
+   "finish_ms": 0.009,
+   "score": 45.5,
+   "final_slots": {
+    "category": "sneakers",
+    "colour": "white",
+    "size": "9",
+    "brand": "Loomsy",
+    "max_price": 3000
+   },
+   "commits": [
+    [
+     14,
+     "P0083"
+    ]
+   ],
+   "baseline": {
+    "final_id": "P0083",
+    "product": {
+     "id": "P0083",
+     "product_id": "P0083",
+     "title": "Loomsy Street Sneakers, White",
+     "brand": "Loomsy",
+     "category": "sneakers",
+     "colour": "white",
+     "size": "9",
+     "price": 2899,
+     "description": "Street sneakers by Loomsy in white. Everyday low-top for college and weekends.",
+     "x": -0.44066,
+     "y": 0.05893,
+     "sector_idx": 11
+    },
+    "correct": true,
+    "searches": 1,
+    "score": 40.0
+   }
+  },
+  "baseline": {
+   "final_id": "P0083",
+   "searches": 1,
+   "searches_during_words": []
+  },
+  "products": {
+   "P0113": {
+    "product_id": "P0113",
+    "title": "Loomsy Court Sneakers, Black",
+    "brand": "Loomsy",
+    "category": "sneakers",
+    "colour": "black",
+    "size": "9",
+    "price": 2049
+   },
+   "P0083": {
+    "product_id": "P0083",
+    "title": "Loomsy Street Sneakers, White",
+    "brand": "Loomsy",
+    "category": "sneakers",
+    "colour": "white",
+    "size": "9",
+    "price": 2899
+   }
+  }
+ },
+ "timing": {
+  "request_id": "dev-0199",
+  "words": [
+   "bhaiya,",
+   "dikhao",
+   "Horavo,",
+   "matlab",
+   "Tikkra",
+   "wrist",
+   "watch",
+   "in",
+   "bhura",
+   "paanch",
+   "hazaar",
+   "tak",
+   "chahiye",
+   "please"
+  ],
+  "target": "P1042",
+  "steps": [
+   {
+    "session_id": "6a1cd161668f",
+    "step": 1,
+    "word": "bhaiya,",
+    "injected": false,
+    "word_role": "neutral",
+    "latency_ms": 0.014,
+    "slots": {
+     "category": null,
+     "colour": null,
+     "size": null,
+     "brand": null,
+     "max_price": null
+    },
+    "negated": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "changed_slots": [],
+    "overridden_slots": [],
+    "overrides_by_slot": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "fuse": {
+     "in_correction": false,
+     "pending_negation": false,
+     "in_unfinished_modifier": false,
+     "price_pending": false,
+     "in_closing_tail": false,
+     "ended_with_sentence_punct": false,
+     "slot_hint": null,
+     "lexical_reversal_cue": false,
+     "fuse_lit": false
+    },
+    "gate_status": "HOLDING",
+    "gate_reason": "HOLD: Gathering selective core slots before spending a remote search.",
+    "confidence": 0.0,
+    "commit": null,
+    "committed_id": null,
+    "searches_used": 0,
+    "wasted_searches": 0,
+    "max_wasted_searches": 2,
+    "max_total_searches": 3,
+    "searched_this_step": false,
+    "cache_hit_this_step": false,
+    "candidate_ids": [],
+    "candidate_count": 0,
+    "truncated": true
+   },
+   {
+    "session_id": "6a1cd161668f",
+    "step": 2,
+    "word": "dikhao",
+    "injected": false,
+    "word_role": "neutral",
+    "latency_ms": 0.007,
+    "slots": {
+     "category": null,
+     "colour": null,
+     "size": null,
+     "brand": null,
+     "max_price": null
+    },
+    "negated": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "changed_slots": [],
+    "overridden_slots": [],
+    "overrides_by_slot": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "fuse": {
+     "in_correction": false,
+     "pending_negation": false,
+     "in_unfinished_modifier": false,
+     "price_pending": false,
+     "in_closing_tail": false,
+     "ended_with_sentence_punct": false,
+     "slot_hint": null,
+     "lexical_reversal_cue": false,
+     "fuse_lit": false
+    },
+    "gate_status": "HOLDING",
+    "gate_reason": "HOLD: Gathering selective core slots before spending a remote search.",
+    "confidence": 0.0,
+    "commit": null,
+    "committed_id": null,
+    "searches_used": 0,
+    "wasted_searches": 0,
+    "max_wasted_searches": 2,
+    "max_total_searches": 3,
+    "searched_this_step": false,
+    "cache_hit_this_step": false,
+    "candidate_ids": [],
+    "candidate_count": 0,
+    "truncated": true
+   },
+   {
+    "session_id": "6a1cd161668f",
+    "step": 3,
+    "word": "Horavo,",
+    "injected": false,
+    "word_role": "slot",
+    "latency_ms": 0.007,
+    "slots": {
+     "category": null,
+     "colour": null,
+     "size": null,
+     "brand": "Horavo",
+     "max_price": null
+    },
+    "negated": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "changed_slots": [
+     "brand"
+    ],
+    "overridden_slots": [],
+    "overrides_by_slot": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "fuse": {
+     "in_correction": false,
+     "pending_negation": false,
+     "in_unfinished_modifier": false,
+     "price_pending": false,
+     "in_closing_tail": false,
+     "ended_with_sentence_punct": false,
+     "slot_hint": null,
+     "lexical_reversal_cue": false,
+     "fuse_lit": false
+    },
+    "gate_status": "HOLDING",
+    "gate_reason": "HOLD: Gathering selective core slots before spending a remote search.",
+    "confidence": 0.0,
+    "commit": null,
+    "committed_id": null,
+    "searches_used": 0,
+    "wasted_searches": 0,
+    "max_wasted_searches": 2,
+    "max_total_searches": 3,
+    "searched_this_step": false,
+    "cache_hit_this_step": false,
+    "candidate_ids": [],
+    "candidate_count": 0,
+    "truncated": true
+   },
+   {
+    "session_id": "6a1cd161668f",
+    "step": 4,
+    "word": "matlab",
+    "injected": false,
+    "word_role": "reversal",
+    "latency_ms": 0.002,
+    "slots": {
+     "category": null,
+     "colour": null,
+     "size": null,
+     "brand": "Horavo",
+     "max_price": null
+    },
+    "negated": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "changed_slots": [],
+    "overridden_slots": [],
+    "overrides_by_slot": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "fuse": {
+     "in_correction": true,
+     "pending_negation": false,
+     "in_unfinished_modifier": false,
+     "price_pending": false,
+     "in_closing_tail": false,
+     "ended_with_sentence_punct": false,
+     "slot_hint": null,
+     "lexical_reversal_cue": true,
+     "fuse_lit": true
+    },
+    "gate_status": "FUSE TRIPPED",
+    "gate_reason": "HOLD: Reversal/negation cue active — Commit Gate locked until override resolves.",
+    "confidence": 0.0,
+    "commit": null,
+    "committed_id": null,
+    "searches_used": 0,
+    "wasted_searches": 0,
+    "max_wasted_searches": 2,
+    "max_total_searches": 3,
+    "searched_this_step": false,
+    "cache_hit_this_step": false,
+    "candidate_ids": [],
+    "candidate_count": 0,
+    "truncated": true
+   },
+   {
+    "session_id": "6a1cd161668f",
+    "step": 5,
+    "word": "Tikkra",
+    "injected": false,
+    "word_role": "reversal",
+    "latency_ms": 0.007,
+    "slots": {
+     "category": null,
+     "colour": null,
+     "size": null,
+     "brand": "Tikkra",
+     "max_price": null
+    },
+    "negated": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "changed_slots": [
+     "brand"
+    ],
+    "overridden_slots": [
+     {
+      "slot": "brand",
+      "old_val": "Horavo",
+      "new_val": "Tikkra",
+      "step": 5,
+      "word": "Tikkra"
+     }
+    ],
+    "overrides_by_slot": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [
+      {
+       "slot": "brand",
+       "old_val": "Horavo",
+       "new_val": "Tikkra",
+       "step": 5,
+       "word": "Tikkra"
+      }
+     ],
+     "max_price": []
+    },
+    "fuse": {
+     "in_correction": false,
+     "pending_negation": false,
+     "in_unfinished_modifier": false,
+     "price_pending": false,
+     "in_closing_tail": false,
+     "ended_with_sentence_punct": false,
+     "slot_hint": null,
+     "lexical_reversal_cue": false,
+     "fuse_lit": false
+    },
+    "gate_status": "HOLDING",
+    "gate_reason": "HOLD: Gathering selective core slots before spending a remote search.",
+    "confidence": 0.0,
+    "commit": null,
+    "committed_id": null,
+    "searches_used": 0,
+    "wasted_searches": 0,
+    "max_wasted_searches": 2,
+    "max_total_searches": 3,
+    "searched_this_step": false,
+    "cache_hit_this_step": false,
+    "candidate_ids": [],
+    "candidate_count": 0,
+    "truncated": true
+   },
+   {
+    "session_id": "6a1cd161668f",
+    "step": 6,
+    "word": "wrist",
+    "injected": false,
+    "word_role": "modifier",
+    "latency_ms": 0.006,
+    "slots": {
+     "category": null,
+     "colour": null,
+     "size": null,
+     "brand": "Tikkra",
+     "max_price": null
+    },
+    "negated": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "changed_slots": [],
+    "overridden_slots": [],
+    "overrides_by_slot": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [
+      {
+       "slot": "brand",
+       "old_val": "Horavo",
+       "new_val": "Tikkra",
+       "step": 5,
+       "word": "Tikkra"
+      }
+     ],
+     "max_price": []
+    },
+    "fuse": {
+     "in_correction": false,
+     "pending_negation": false,
+     "in_unfinished_modifier": true,
+     "price_pending": false,
+     "in_closing_tail": false,
+     "ended_with_sentence_punct": false,
+     "slot_hint": null,
+     "lexical_reversal_cue": false,
+     "fuse_lit": true
+    },
+    "gate_status": "HOLDING",
+    "gate_reason": "HOLD: Unfinished modifier (multi-word modifier) — waiting for next token.",
+    "confidence": 0.0,
+    "commit": null,
+    "committed_id": null,
+    "searches_used": 0,
+    "wasted_searches": 0,
+    "max_wasted_searches": 2,
+    "max_total_searches": 3,
+    "searched_this_step": false,
+    "cache_hit_this_step": false,
+    "candidate_ids": [],
+    "candidate_count": 0,
+    "truncated": true
+   },
+   {
+    "session_id": "6a1cd161668f",
+    "step": 7,
+    "word": "watch",
+    "injected": false,
+    "word_role": "slot",
+    "latency_ms": 0.005,
+    "slots": {
+     "category": "watches",
+     "colour": null,
+     "size": null,
+     "brand": "Tikkra",
+     "max_price": null
+    },
+    "negated": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "changed_slots": [
+     "category"
+    ],
+    "overridden_slots": [],
+    "overrides_by_slot": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [
+      {
+       "slot": "brand",
+       "old_val": "Horavo",
+       "new_val": "Tikkra",
+       "step": 5,
+       "word": "Tikkra"
+      }
+     ],
+     "max_price": []
+    },
+    "fuse": {
+     "in_correction": false,
+     "pending_negation": false,
+     "in_unfinished_modifier": false,
+     "price_pending": false,
+     "in_closing_tail": false,
+     "ended_with_sentence_punct": false,
+     "slot_hint": null,
+     "lexical_reversal_cue": false,
+     "fuse_lit": false
+    },
+    "gate_status": "HOLDING",
+    "gate_reason": "HOLD: Gathering selective core slots before spending a remote search.",
+    "confidence": 0.0,
+    "commit": null,
+    "committed_id": null,
+    "searches_used": 0,
+    "wasted_searches": 0,
+    "max_wasted_searches": 2,
+    "max_total_searches": 3,
+    "searched_this_step": false,
+    "cache_hit_this_step": false,
+    "candidate_ids": [],
+    "candidate_count": 0,
+    "truncated": true
+   },
+   {
+    "session_id": "6a1cd161668f",
+    "step": 8,
+    "word": "in",
+    "injected": false,
+    "word_role": "modifier",
+    "latency_ms": 0.003,
+    "slots": {
+     "category": "watches",
+     "colour": null,
+     "size": null,
+     "brand": "Tikkra",
+     "max_price": null
+    },
+    "negated": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "changed_slots": [],
+    "overridden_slots": [],
+    "overrides_by_slot": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [
+      {
+       "slot": "brand",
+       "old_val": "Horavo",
+       "new_val": "Tikkra",
+       "step": 5,
+       "word": "Tikkra"
+      }
+     ],
+     "max_price": []
+    },
+    "fuse": {
+     "in_correction": false,
+     "pending_negation": false,
+     "in_unfinished_modifier": true,
+     "price_pending": false,
+     "in_closing_tail": false,
+     "ended_with_sentence_punct": false,
+     "slot_hint": "colour",
+     "lexical_reversal_cue": false,
+     "fuse_lit": true
+    },
+    "gate_status": "HOLDING",
+    "gate_reason": "HOLD: Unfinished modifier (colour) — waiting for next token.",
+    "confidence": 0.0,
+    "commit": null,
+    "committed_id": null,
+    "searches_used": 0,
+    "wasted_searches": 0,
+    "max_wasted_searches": 2,
+    "max_total_searches": 3,
+    "searched_this_step": false,
+    "cache_hit_this_step": false,
+    "candidate_ids": [],
+    "candidate_count": 0,
+    "truncated": true
+   },
+   {
+    "session_id": "6a1cd161668f",
+    "step": 9,
+    "word": "bhura",
+    "injected": false,
+    "word_role": "slot",
+    "latency_ms": 0.237,
+    "slots": {
+     "category": "watches",
+     "colour": "brown",
+     "size": null,
+     "brand": "Tikkra",
+     "max_price": null
+    },
+    "negated": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "changed_slots": [
+     "colour"
+    ],
+    "overridden_slots": [],
+    "overrides_by_slot": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [
+      {
+       "slot": "brand",
+       "old_val": "Horavo",
+       "new_val": "Tikkra",
+       "step": 5,
+       "word": "Tikkra"
+      }
+     ],
+     "max_price": []
+    },
+    "fuse": {
+     "in_correction": false,
+     "pending_negation": false,
+     "in_unfinished_modifier": false,
+     "price_pending": false,
+     "in_closing_tail": false,
+     "ended_with_sentence_punct": false,
+     "slot_hint": null,
+     "lexical_reversal_cue": false,
+     "fuse_lit": false
+    },
+    "gate_status": "HOLDING",
+    "gate_reason": "HOLD: 2 candidates match current search pool — waiting for disambiguating slot.",
+    "confidence": 0.5,
+    "commit": null,
+    "committed_id": null,
+    "searches_used": 1,
+    "wasted_searches": 0,
+    "max_wasted_searches": 2,
+    "max_total_searches": 3,
+    "searched_this_step": true,
+    "cache_hit_this_step": false,
+    "candidate_ids": [
+     "P1042",
+     "P1016"
+    ],
+    "candidate_count": 2,
+    "truncated": false
+   },
+   {
+    "session_id": "6a1cd161668f",
+    "step": 10,
+    "word": "paanch",
+    "injected": false,
+    "word_role": "modifier",
+    "latency_ms": 0.019,
+    "slots": {
+     "category": "watches",
+     "colour": "brown",
+     "size": null,
+     "brand": "Tikkra",
+     "max_price": null
+    },
+    "negated": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "changed_slots": [],
+    "overridden_slots": [],
+    "overrides_by_slot": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [
+      {
+       "slot": "brand",
+       "old_val": "Horavo",
+       "new_val": "Tikkra",
+       "step": 5,
+       "word": "Tikkra"
+      }
+     ],
+     "max_price": []
+    },
+    "fuse": {
+     "in_correction": false,
+     "pending_negation": false,
+     "in_unfinished_modifier": true,
+     "price_pending": false,
+     "in_closing_tail": false,
+     "ended_with_sentence_punct": false,
+     "slot_hint": null,
+     "lexical_reversal_cue": false,
+     "fuse_lit": true
+    },
+    "gate_status": "HOLDING",
+    "gate_reason": "HOLD: Unfinished modifier (multi-word modifier) — waiting for next token.",
+    "confidence": 0.5,
+    "commit": null,
+    "committed_id": null,
+    "searches_used": 1,
+    "wasted_searches": 0,
+    "max_wasted_searches": 2,
+    "max_total_searches": 3,
+    "searched_this_step": false,
+    "cache_hit_this_step": true,
+    "candidate_ids": [
+     "P1042",
+     "P1016"
+    ],
+    "candidate_count": 2,
+    "truncated": false
+   },
+   {
+    "session_id": "6a1cd161668f",
+    "step": 11,
+    "word": "hazaar",
+    "injected": false,
+    "word_role": "modifier",
+    "latency_ms": 0.016,
+    "slots": {
+     "category": "watches",
+     "colour": "brown",
+     "size": null,
+     "brand": "Tikkra",
+     "max_price": 5000
+    },
+    "negated": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "changed_slots": [
+     "max_price"
+    ],
+    "overridden_slots": [],
+    "overrides_by_slot": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [
+      {
+       "slot": "brand",
+       "old_val": "Horavo",
+       "new_val": "Tikkra",
+       "step": 5,
+       "word": "Tikkra"
+      }
+     ],
+     "max_price": []
+    },
+    "fuse": {
+     "in_correction": false,
+     "pending_negation": false,
+     "in_unfinished_modifier": true,
+     "price_pending": true,
+     "in_closing_tail": false,
+     "ended_with_sentence_punct": false,
+     "slot_hint": null,
+     "lexical_reversal_cue": false,
+     "fuse_lit": true
+    },
+    "gate_status": "HOLDING",
+    "gate_reason": "HOLD: Budget/price phrase open — waiting for number completion.",
+    "confidence": 0.52,
+    "commit": null,
+    "committed_id": null,
+    "searches_used": 1,
+    "wasted_searches": 0,
+    "max_wasted_searches": 2,
+    "max_total_searches": 3,
+    "searched_this_step": false,
+    "cache_hit_this_step": true,
+    "candidate_ids": [
+     "P1042"
+    ],
+    "candidate_count": 1,
+    "truncated": false
+   },
+   {
+    "session_id": "6a1cd161668f",
+    "step": 12,
+    "word": "tak",
+    "injected": false,
+    "word_role": "neutral",
+    "latency_ms": 0.015,
+    "slots": {
+     "category": "watches",
+     "colour": "brown",
+     "size": null,
+     "brand": "Tikkra",
+     "max_price": 5000
+    },
+    "negated": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "changed_slots": [],
+    "overridden_slots": [],
+    "overrides_by_slot": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [
+      {
+       "slot": "brand",
+       "old_val": "Horavo",
+       "new_val": "Tikkra",
+       "step": 5,
+       "word": "Tikkra"
+      }
+     ],
+     "max_price": []
+    },
+    "fuse": {
+     "in_correction": false,
+     "pending_negation": false,
+     "in_unfinished_modifier": false,
+     "price_pending": false,
+     "in_closing_tail": false,
+     "ended_with_sentence_punct": false,
+     "slot_hint": null,
+     "lexical_reversal_cue": false,
+     "fuse_lit": false
+    },
+    "gate_status": "ARMED",
+    "gate_reason": "ARMED (P1042): 1 unique candidate — holding Gate until closing tail confirms no late reversal.",
+    "confidence": 0.82,
+    "commit": null,
+    "committed_id": null,
+    "searches_used": 1,
+    "wasted_searches": 0,
+    "max_wasted_searches": 2,
+    "max_total_searches": 3,
+    "searched_this_step": false,
+    "cache_hit_this_step": true,
+    "candidate_ids": [
+     "P1042"
+    ],
+    "candidate_count": 1,
+    "truncated": false
+   },
+   {
+    "session_id": "6a1cd161668f",
+    "step": 13,
+    "word": "chahiye",
+    "injected": false,
+    "word_role": "commit",
+    "latency_ms": 0.014,
+    "slots": {
+     "category": "watches",
+     "colour": "brown",
+     "size": null,
+     "brand": "Tikkra",
+     "max_price": 5000
+    },
+    "negated": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "changed_slots": [],
+    "overridden_slots": [],
+    "overrides_by_slot": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [
+      {
+       "slot": "brand",
+       "old_val": "Horavo",
+       "new_val": "Tikkra",
+       "step": 5,
+       "word": "Tikkra"
+      }
+     ],
+     "max_price": []
+    },
+    "fuse": {
+     "in_correction": false,
+     "pending_negation": false,
+     "in_unfinished_modifier": false,
+     "price_pending": false,
+     "in_closing_tail": true,
+     "ended_with_sentence_punct": false,
+     "slot_hint": null,
+     "lexical_reversal_cue": false,
+     "fuse_lit": false
+    },
+    "gate_status": "COMMITTED EARLY",
+    "gate_reason": "FIRE: Unique non-truncated match (P1042) + closing tail confirmed — committing early.",
+    "confidence": 0.95,
+    "commit": "P1042",
+    "committed_id": "P1042",
+    "searches_used": 1,
+    "wasted_searches": 0,
+    "max_wasted_searches": 2,
+    "max_total_searches": 3,
+    "searched_this_step": false,
+    "cache_hit_this_step": true,
+    "candidate_ids": [
+     "P1042"
+    ],
+    "candidate_count": 1,
+    "truncated": false
+   },
+   {
+    "session_id": "6a1cd161668f",
+    "step": 14,
+    "word": "please",
+    "injected": false,
+    "word_role": "closing",
+    "latency_ms": 0.013,
+    "slots": {
+     "category": "watches",
+     "colour": "brown",
+     "size": null,
+     "brand": "Tikkra",
+     "max_price": 5000
+    },
+    "negated": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [],
+     "max_price": []
+    },
+    "changed_slots": [],
+    "overridden_slots": [],
+    "overrides_by_slot": {
+     "category": [],
+     "colour": [],
+     "size": [],
+     "brand": [
+      {
+       "slot": "brand",
+       "old_val": "Horavo",
+       "new_val": "Tikkra",
+       "step": 5,
+       "word": "Tikkra"
+      }
+     ],
+     "max_price": []
+    },
+    "fuse": {
+     "in_correction": false,
+     "pending_negation": false,
+     "in_unfinished_modifier": false,
+     "price_pending": false,
+     "in_closing_tail": true,
+     "ended_with_sentence_punct": false,
+     "slot_hint": null,
+     "lexical_reversal_cue": false,
+     "fuse_lit": false
+    },
+    "gate_status": "COMMITTED EARLY",
+    "gate_reason": "LOCKED (P1042): Early commit emitted — monitoring trailing words.",
+    "confidence": 0.95,
+    "commit": null,
+    "committed_id": "P1042",
+    "searches_used": 1,
+    "wasted_searches": 0,
+    "max_wasted_searches": 2,
+    "max_total_searches": 3,
+    "searched_this_step": false,
+    "cache_hit_this_step": true,
+    "candidate_ids": [
+     "P1042"
+    ],
+    "candidate_count": 1,
+    "truncated": false
+   }
+  ],
+  "finish": {
+   "session_id": "6a1cd161668f",
+   "final_id": "P1042",
+   "product": {
+    "id": "P1042",
+    "product_id": "P1042",
+    "title": "Tikkra Dress Watch, Brown",
+    "brand": "Tikkra",
+    "category": "watches",
+    "colour": "brown",
+    "size": "",
+    "price": 4799,
+    "description": "Dress watch by Tikkra in brown. Two-year warranty.",
+    "x": -0.13664,
+    "y": -0.50424,
+    "sector_idx": 15
+   },
+   "target_id": "P1042",
+   "target_product": {
+    "id": "P1042",
+    "product_id": "P1042",
+    "title": "Tikkra Dress Watch, Brown",
+    "brand": "Tikkra",
+    "category": "watches",
+    "colour": "brown",
+    "size": "",
+    "price": 4799,
+    "description": "Dress watch by Tikkra in brown. Two-year warranty.",
+    "x": -0.13664,
+    "y": -0.50424,
+    "sector_idx": 15
+   },
+   "mutated": false,
+   "correct": true,
+   "wrong_commits": 0,
+   "early_words": 1,
+   "early_share": 0.0714,
+   "words_total": 14,
+   "searches_used": 1,
+   "wasted_searches": 0,
+   "finish_searched": false,
+   "finish_ms": 0.01,
+   "score": 44.3,
+   "final_slots": {
+    "category": "watches",
+    "colour": "brown",
+    "size": null,
+    "brand": "Tikkra",
+    "max_price": 5000
+   },
+   "commits": [
+    [
+     13,
+     "P1042"
+    ]
+   ],
+   "baseline": {
+    "final_id": "P1028",
+    "product": {
+     "id": "P1028",
+     "product_id": "P1028",
+     "title": "Tikkra Field Watch, Black",
+     "brand": "Tikkra",
+     "category": "watches",
+     "colour": "black",
+     "size": "",
+     "price": 2499,
+     "description": "Field watch by Tikkra in black. Stainless steel case.",
+     "x": -0.10321,
+     "y": -0.47507,
+     "sector_idx": 15
+    },
+    "correct": false,
+    "searches": 1,
+    "score": 0.0
+   }
+  },
+  "baseline": {
+   "final_id": "P1028",
+   "searches": 1,
+   "searches_during_words": []
+  },
+  "products": {
+   "P1016": {
+    "product_id": "P1016",
+    "title": "Tikkra Chronograph Watch, Brown",
+    "brand": "Tikkra",
+    "category": "watches",
+    "colour": "brown",
+    "size": "",
+    "price": 6099
+   },
+   "P1042": {
+    "product_id": "P1042",
+    "title": "Tikkra Dress Watch, Brown",
+    "brand": "Tikkra",
+    "category": "watches",
+    "colour": "brown",
+    "size": "",
+    "price": 4799
+   },
+   "P1028": {
+    "product_id": "P1028",
+    "title": "Tikkra Field Watch, Black",
+    "brand": "Tikkra",
+    "category": "watches",
+    "colour": "black",
+    "size": "",
+    "price": 2499
+   }
+  }
+ }
+}

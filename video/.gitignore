@@ -1,0 +1,6 @@
+node_modules/
+out/
+public/app/
+public/audio/
+audio/.venv/
+audio/takes/

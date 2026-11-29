@@ -81,6 +81,10 @@ def make_handler(app_state: DemoAppState):
             parsed = urlparse(self.path)
             path = parsed.path
 
+            if path == "/api/health":
+                self._send_json(HTTPStatus.OK, {"ok": True})
+                return
+
             if path == "/api/bootstrap":
                 self._send_json(
                     HTTPStatus.OK,

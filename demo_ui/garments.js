@@ -1,4 +1,4 @@
-/* AgentX storefront · local product imagery.
+/* ANTICIPATE · local product imagery.
    catalogue.csv ships no photographs and no image URLs, so every product picture is
    drawn here from the product's REAL category, colour and brand. If a catalogue row ever
    carries `image_url` / `image`, the UI uses that photograph instead (see app.js productImg). */
@@ -42,7 +42,7 @@
         : '<path d="M164 138 C172 116 228 116 236 138 C226 152 174 152 164 138Z" fill="' + darken(dk, 0.35) + '"/>' +
         '<path d="M186 146 L183 202" stroke="' + lt + '" stroke-width="4" stroke-linecap="round"/><path d="M214 146 L217 202" stroke="' + lt + '" stroke-width="4" stroke-linecap="round"/>' +
         '<path d="M150 268 L250 268 L264 322 L136 322 Z" fill="' + darken(c, 0.12) + '" stroke="' + dk + '" stroke-width="2"/>' +
-        '<text x="200" y="222" font-size="12" font-weight="700" text-anchor="middle" fill="' + o.ink + '" opacity=".85" font-family="Inter,Segoe UI,sans-serif">' + esc(o.brand) + '</text>');
+        '<text x="200" y="222" font-size="12" font-weight="700" text-anchor="middle" fill="' + o.ink + '" opacity=".85" font-family="-apple-system,Helvetica,sans-serif">' + esc(o.brand) + '</text>');
   };
   D.jackets = function (c, g, dk, lt, o) {
     var back = o.view === 'back';
@@ -51,13 +51,13 @@
       '<path d="M70 322 L106 330 L108 342 L68 334 Z M330 322 L294 330 L292 342 L332 334 Z" fill="' + dk + '"/>' +
       '<path d="M150 140 L176 112 L200 134 L224 112 L250 140 L226 166 L200 150 L174 166 Z" fill="' + dk + '"/>' +
       (back ? '' : '<path d="M200 150 L200 352" stroke="' + lt + '" stroke-width="3"/><path d="M148 258 L184 258 L184 300 L148 300Z M252 258 L216 258 L216 300 L252 300Z" fill="none" stroke="' + dk + '" stroke-width="3"/>' +
-        '<text x="228" y="198" font-size="10" font-weight="700" fill="' + o.ink + '" opacity=".8" font-family="Inter,Segoe UI,sans-serif">' + esc(o.brand) + '</text>');
+        '<text x="228" y="198" font-size="10" font-weight="700" fill="' + o.ink + '" opacity=".8" font-family="-apple-system,Helvetica,sans-serif">' + esc(o.brand) + '</text>');
   };
   D['t-shirts'] = function (c, g, dk, lt, o) {
     return '<path d="M140 120 L92 152 L118 202 L146 184 L142 350 L258 350 L254 184 L282 202 L308 152 L260 120 C240 140 160 140 140 120Z" fill="' + g + '"/>' +
       '<path d="M158 124 C176 148 224 148 242 124 C230 112 170 112 158 124Z" fill="' + dk + '"/>' +
       '<path d="M142 340 L258 340 L258 352 L142 352Z" fill="' + darken(c, 0.1) + '"/>' +
-      (o.view === 'back' ? '' : '<text x="200" y="214" font-size="13" font-weight="800" text-anchor="middle" fill="' + o.ink + '" opacity=".85" font-family="Inter,Segoe UI,sans-serif" letter-spacing="1">' + esc(o.brand.toUpperCase()) + '</text>');
+      (o.view === 'back' ? '' : '<text x="200" y="214" font-size="13" font-weight="800" text-anchor="middle" fill="' + o.ink + '" opacity=".85" font-family="-apple-system,Helvetica,sans-serif" letter-spacing="1">' + esc(o.brand.toUpperCase()) + '</text>');
   };
   D.shirts = function (c, g, dk, lt, o) {
     var back = o.view === 'back', s = '';
@@ -110,7 +110,7 @@
       '<path d="M104 246 C96 262 180 270 300 262 C340 262 356 254 350 248 C330 238 300 240 296 246Z" fill="' + dk + '"/>' +
       '<path d="M200 142 L200 246 M150 160 C160 190 164 220 160 246 M250 160 C240 190 236 220 240 246" stroke="' + darken(c, 0.25) + '" stroke-width="2.5" fill="none"/>' +
       '<circle cx="200" cy="140" r="8" fill="' + dk + '"/>' +
-      (o.view === 'back' ? '' : '<text x="200" y="214" font-size="12" font-weight="800" text-anchor="middle" fill="' + o.ink + '" opacity=".85" font-family="Inter,Segoe UI,sans-serif">' + esc(o.brand.toUpperCase()) + '</text>');
+      (o.view === 'back' ? '' : '<text x="200" y="214" font-size="12" font-weight="800" text-anchor="middle" fill="' + o.ink + '" opacity=".85" font-family="-apple-system,Helvetica,sans-serif">' + esc(o.brand.toUpperCase()) + '</text>');
   };
   D.backpacks = function (c, g, dk, lt, o) {
     return '<path d="M168 84 C168 58 232 58 232 84" fill="none" stroke="' + dk + '" stroke-width="12" stroke-linecap="round"/>' +
@@ -119,14 +119,14 @@
       '<path d="M150 242 L250 242" stroke="' + lt + '" stroke-width="3.5" stroke-linecap="round"/>' +
       '<path d="M150 150 C190 170 210 170 250 150" fill="none" stroke="' + dk + '" stroke-width="3"/>' +
       '<rect x="100" y="150" width="20" height="150" rx="10" fill="' + dk + '"/><rect x="280" y="150" width="20" height="150" rx="10" fill="' + dk + '"/>' +
-      '<text x="200" y="196" font-size="12" font-weight="700" text-anchor="middle" fill="' + o.ink + '" opacity=".85" font-family="Inter,Segoe UI,sans-serif">' + esc(o.brand) + '</text>';
+      '<text x="200" y="196" font-size="12" font-weight="700" text-anchor="middle" fill="' + o.ink + '" opacity=".85" font-family="-apple-system,Helvetica,sans-serif">' + esc(o.brand) + '</text>';
   };
   D.wallets = function (c, g, dk, lt, o) {
     return '<rect x="86" y="140" width="228" height="156" rx="20" fill="' + g + '"/>' +
       '<path d="M86 190 C86 168 106 164 126 164 L314 164 L314 150" fill="none" stroke="' + dk + '" stroke-width="3"/>' +
       '<rect x="250" y="206" width="76" height="54" rx="16" fill="' + dk + '"/><circle cx="278" cy="233" r="7" fill="' + lt + '"/>' +
       '<rect x="98" y="152" width="204" height="132" rx="14" fill="none" stroke="' + lt + '" stroke-width="2" stroke-dasharray="7 6" opacity=".6"/>' +
-      '<text x="150" y="246" font-size="12" font-weight="700" text-anchor="middle" fill="' + o.ink + '" opacity=".85" font-family="Inter,Segoe UI,sans-serif">' + esc(o.brand) + '</text>';
+      '<text x="150" y="246" font-size="12" font-weight="700" text-anchor="middle" fill="' + o.ink + '" opacity=".85" font-family="-apple-system,Helvetica,sans-serif">' + esc(o.brand) + '</text>';
   };
   D.watches = function (c, g, dk, lt, o) {
     var s = '<rect x="164" y="34" width="72" height="332" rx="22" fill="' + darken(c, 0.35) + '"/>';
@@ -144,15 +144,42 @@
       '<rect x="120" y="238" width="26" height="88" rx="13" fill="' + dk + '"/><rect x="254" y="238" width="26" height="88" rx="13" fill="' + dk + '"/>' +
       '<circle cx="104" cy="282" r="12" fill="' + lt + '" opacity=".35"/><circle cx="296" cy="282" r="12" fill="' + lt + '" opacity=".35"/>';
   };
+  /* Side profile, toe to the left. No brand devices: panels and overlays are generic. */
   function shoe(c, g, dk, lt, o, chunky) {
-    var soleY = chunky ? 280 : 290;
-    return '<path d="M52 ' + soleY + ' L346 ' + soleY + ' C358 ' + soleY + ' 360 ' + (soleY + 28) + ' 344 ' + (soleY + 32) + ' L66 ' + (soleY + 32) + ' C48 ' + (soleY + 32) + ' 44 ' + (soleY + 4) + ' 52 ' + soleY + 'Z" fill="' + (isLight(c) ? lt : '#ECEFF6') + '"/>' +
-      '<path d="M60 ' + soleY + ' C62 232 84 196 120 184 L152 192 C172 164 206 166 220 196 L256 222 C306 232 342 254 346 ' + soleY + ' Z" fill="' + g + '"/>' +
-      '<path d="M120 184 L152 192 L160 240 L110 248 C108 220 112 198 120 184Z" fill="' + darken(c, 0.18) + '"/>' +
-      '<path d="M168 196 L186 224 M182 190 L200 220 M196 192 L214 222 M210 200 L226 226" stroke="' + lt + '" stroke-width="4" stroke-linecap="round"/>' +
-      '<path d="M258 224 C290 232 322 248 336 272" fill="none" stroke="' + dk + '" stroke-width="5"/>' +
-      '<path d="M132 258 C170 252 230 256 300 262" fill="none" stroke="' + lt + '" stroke-width="6" stroke-linecap="round" opacity=".9"/>' +
-      (chunky ? '<path d="M70 ' + (soleY + 14) + ' L338 ' + (soleY + 14) + '" stroke="' + dk + '" stroke-width="3" opacity=".25"/>' : '');
+    var light = isLight(c);
+    var finish = 0;
+    String(o.model || '').split('').forEach(function (ch) { finish = (finish * 31 + ch.charCodeAt(0)) % 997; });
+    var sole = light ? '#D6DAE4' : mix(c, '#ffffff', [0.14, 0.82, 0.42][finish % 3]);
+    var line = light ? darken(c, 0.28) : lighten(c, 0.34);
+    var upper = 'M50 268 C46 249 66 239 100 233 C138 226 170 208 192 184 C200 175 214 175 222 184 C236 203 264 207 286 190 C297 181 309 176 318 180 C336 190 350 226 352 262 L350 276 L56 282 Z';
+    var s = '<path d="' + upper + '" fill="' + g + '"/>';
+    /* knit texture */
+    for (var y = 0; y < 5; y += 1) {
+      s += '<path d="M' + (74 + y * 6) + ' ' + (268 - y * 7) + ' C130 ' + (262 - y * 8) + ' 168 ' + (250 - y * 11) + ' ' + (190 + y * 3) + ' ' + (232 - y * 9) + '" fill="none" stroke="' + line + '" stroke-width="1.6" stroke-dasharray="1.5 5" stroke-linecap="round" opacity=".55"/>';
+    }
+    /* toe cap, heel counter, collar, tongue */
+    s += '<path d="M50 268 C47 252 62 242 90 235 C108 244 124 258 128 280 L56 282Z" fill="' + darken(c, 0.12) + '" opacity=".92"/>' +
+      '<path d="M300 184 C308 178 313 178 318 180 C336 190 350 226 352 262 L351 272 L308 272 C322 244 318 208 300 184Z" fill="' + darken(c, 0.24) + '"/>' +
+      '<path d="M222 184 C236 203 264 207 286 190 C276 214 242 220 222 184Z" fill="' + darken(c, 0.62) + '"/>' +
+      '<path d="M190 187 C196 172 214 170 224 186 L218 196 C210 186 200 186 190 195Z" fill="' + darken(c, 0.1) + '"/>' +
+      /* lace panel */
+      '<path d="M138 224 C162 212 180 198 192 186 L222 198 C204 220 182 234 158 244Z" fill="' + darken(c, 0.2) + '"/>';
+    for (var i = 0; i < 5; i += 1) {
+      s += '<path d="M' + (145 + i * 12.5) + ' ' + (219 - i * 8) + ' C' + (156 + i * 12.5) + ' ' + (221 - i * 8) + ' ' + (162 + i * 12.5) + ' ' + (227 - i * 8) + ' ' + (167 + i * 12.5) + ' ' + (236 - i * 8) + '" fill="none" stroke="' + line + '" stroke-width="3.6" stroke-linecap="round"/>';
+    }
+    /* side overlay sweeping to the heel */
+    s += '<path d="M132 272 C190 266 236 244 268 216 C286 232 316 236 336 224 C340 238 338 246 334 250 C300 262 262 254 246 252 C214 268 178 276 132 272Z" fill="' + darken(c, 0.16) + '"/>' +
+      '<path d="M146 267 C196 260 236 240 266 215" fill="none" stroke="' + line + '" stroke-width="2.4" stroke-linecap="round"/>' +
+      '<path d="M58 262 C70 246 96 240 110 237" fill="none" stroke="' + lt + '" stroke-width="2" opacity=".6"/>';
+    s += chunky
+      ? '<path d="M46 264 C96 282 168 276 236 264 C284 256 320 244 351 250 C366 268 365 294 348 303 C306 312 262 301 214 309 C164 318 106 321 72 310 C52 302 42 282 46 264Z" fill="' + sole + '"/>' +
+        '<path d="M52 285 C120 304 184 290 244 285 C294 281 330 268 362 272" fill="none" stroke="' + darken(sole, 0.28) + '" stroke-width="2.4"/>' +
+        '<path d="M230 296 C268 290 310 296 352 288 C354 292 351 298 346 301 C306 310 266 299 226 306Z" fill="' + darken(sole, 0.2) + '"/>' +
+        '<path d="M68 308 C104 322 164 318 214 309 C262 301 306 312 346 303 C338 318 306 321 268 316 C222 310 178 326 124 324 C98 323 78 318 68 308Z" fill="' + darken(c, light ? 0.55 : 0.5) + '"/>'
+      : '<path d="M48 268 C128 282 262 276 353 260 C361 276 360 300 346 306 L70 312 C52 305 44 286 48 268Z" fill="' + sole + '"/>' +
+        '<path d="M54 292 C140 301 262 295 358 280" fill="none" stroke="' + darken(sole, 0.25) + '" stroke-width="2.2"/>' +
+        '<path d="M70 312 L346 306 C342 316 332 319 316 319 L96 321 C82 321 74 318 70 312Z" fill="' + darken(c, light ? 0.5 : 0.4) + '"/>';
+    return s;
   }
   D.sneakers = function (c, g, dk, lt, o) { return shoe(c, g, dk, lt, o, false); };
   D['running shoes'] = function (c, g, dk, lt, o) { return shoe(c, g, dk, lt, o, true); };
@@ -174,13 +201,14 @@
       '<path d="M250 40 L360 40 L360 150 C320 120 290 90 250 40Z" fill="' + lt + '" opacity=".12"/>';
   }
 
-  function svg(item, view) {
+  function svg(item, view, opts) {
+    var card = !!(opts && opts.card);
     view = view || 'front';
     var id = (uid += 1);
     var base = HEX[String(item.colour || '').toLowerCase()] || '#6B7280';
     var g = 'url(#g' + id + ')';
     var dk = darken(base, 0.32), lt = lighten(base, 0.38);
-    var o = { view: view, brand: item.brand || '', ink: isLight(base) ? '#1B1D24' : '#F1F3F8' };
+    var o = { view: view, model: item.title || '', brand: item.brand || '', ink: isLight(base) ? '#1B1D24' : '#F1F3F8' };
     var drawer = D[item.category] || D.hoodies;
     var mirror = view === 'back' && !VIEWBOXES[item.category];
     var body = '', fx = '', maskShape = '';
@@ -188,8 +216,8 @@
       body = fabricView(base, dk, lt, id);
     } else {
       body = drawer(base, g, dk, lt, o);
-      maskShape = drawer('#fff', '#fff', '#fff', '#fff', { view: view, brand: '', ink: '#fff' });
-      fx = '<g mask="url(#mk' + id + ')">' +
+      maskShape = drawer('#fff', '#fff', '#fff', '#fff', { view: view, model: '', brand: '', ink: '#fff' });
+      fx = /shoes|sneakers|sandals/.test(item.category) ? '' : '<g mask="url(#mk' + id + ')">' +
         '<rect x="-40" y="-40" width="480" height="480" fill="#808080" filter="url(#nz' + id + ')" opacity=".17" style="mix-blend-mode:multiply"/>' +
         '<g style="mix-blend-mode:multiply" opacity=".34" filter="url(#bl' + id + ')">' +
         '<ellipse cx="150" cy="250" rx="16" ry="90" fill="#000" transform="rotate(14 150 250)"/>' +
@@ -201,35 +229,29 @@
     }
     var stage = view === 'fabric' ? '<g>' + body + '</g>'
       : '<g transform="translate(200 215) scale(1.16) translate(-200 -215)">' + body + fx + '</g>';
-    return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -45 400 500" role="img" aria-label="' + esc((item.title || 'Product') + ' - ' + view + ' view') + '" preserveAspectRatio="xMidYMid slice">' +
+    /* studio lighting: cool top-left rim, warm crimson kicker from the right */
+    var lit = view === 'fabric' ? stage : '<g filter="url(#rim' + id + ')">' + stage + '</g>';
+    var shoeLike = /shoes|sneakers|sandals/.test(item.category);
+    var box = card ? (shoeLike ? '30 128 340 232' : '20 50 360 345') : '0 -45 400 500';
+    return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="' + box + '" role="img" aria-label="' + esc((item.title || 'Product') + ' - ' + view + ' view') + '" preserveAspectRatio="xMidYMid ' + (card ? 'meet' : 'slice') + '">' +
       '<defs>' +
-      '<radialGradient id="bg' + id + '" cx="50%" cy="38%" r="75%"><stop offset="0" stop-color="#EEEAE2"/><stop offset=".65" stop-color="#D8D3C9"/><stop offset="1" stop-color="#BFBAAF"/></radialGradient>' +
-      '<linearGradient id="fl' + id + '" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B9B4A9" stop-opacity="0"/><stop offset="1" stop-color="#A39E93" stop-opacity=".7"/></linearGradient>' +
-      '<linearGradient id="g' + id + '" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="' + lighten(base, 0.16) + '"/><stop offset=".5" stop-color="' + base + '"/><stop offset="1" stop-color="' + darken(base, 0.28) + '"/></linearGradient>' +
+      '<radialGradient id="bg' + id + '" cx="50%" cy="40%" r="72%"><stop offset="0" stop-color="#4A4E59"/><stop offset=".55" stop-color="#23252C"/><stop offset="1" stop-color="#0D0E12"/></radialGradient>' +
+      '<linearGradient id="g' + id + '" x1="0" y1="0" x2=".35" y2="1"><stop offset="0" stop-color="' + lighten(base, 0.24) + '"/><stop offset=".45" stop-color="' + base + '"/><stop offset="1" stop-color="' + darken(base, 0.34) + '"/></linearGradient>' +
+      '<filter id="rim' + id + '" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">' +
+        '<feOffset in="SourceAlpha" dx="1.5" dy="3" result="o1"/><feComposite in="SourceAlpha" in2="o1" operator="out" result="e1"/>' +
+        '<feFlood flood-color="#E9EEFF" flood-opacity=".85"/><feComposite in2="e1" operator="in" result="r1"/>' +
+        '<feOffset in="SourceAlpha" dx="-3" dy="-1" result="o2"/><feComposite in="SourceAlpha" in2="o2" operator="out" result="e2"/>' +
+        '<feFlood flood-color="#FF5A5F" flood-opacity=".6"/><feComposite in2="e2" operator="in" result="r2"/>' +
+        '<feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="r1"/><feMergeNode in="r2"/></feMerge></filter>' +
       '<filter id="nz' + id + '" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="4"/><feColorMatrix type="saturate" values="0"/></filter>' +
       '<filter id="bl' + id + '" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="9"/></filter>' +
       '<filter id="sd' + id + '" x="-30%" y="-80%" width="160%" height="260%"><feGaussianBlur stdDeviation="7"/></filter>' +
       '<mask id="mk' + id + '" maskUnits="userSpaceOnUse" x="-100" y="-100" width="600" height="600"><g>' + maskShape + '</g></mask>' +
       '</defs>' +
-      '<rect x="0" y="-45" width="400" height="500" fill="url(#bg' + id + ')"/>' +
-      '<rect x="0" y="300" width="400" height="155" fill="url(#fl' + id + ')"/>' +
-      (view === 'fabric' ? '' : '<ellipse cx="200" cy="384" rx="126" ry="12" fill="#000" opacity=".3" filter="url(#sd' + id + ')"/>') +
-      stage + '</svg>';
+      (card ? '' : '<rect x="0" y="-45" width="400" height="500" fill="url(#bg' + id + ')"/>') +
+      (view === 'fabric' ? '' : '<ellipse cx="200" cy="' + (shoeLike ? 343 : 384) + '" rx="150" ry="11" fill="#000" opacity=".65" filter="url(#sd' + id + ')"/>') +
+      lit + '</svg>';
   }
 
-  /* Abstract violet fabric-fold hero backdrop (decorative). */
-  function heroSvg() {
-    return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" preserveAspectRatio="xMidYMid slice" aria-hidden="true">' +
-      '<defs><radialGradient id="hg1" cx="30%" cy="60%" r="70%"><stop offset="0" stop-color="#6B2FD0" stop-opacity=".85"/><stop offset=".6" stop-color="#2A1466" stop-opacity=".55"/><stop offset="1" stop-color="#090A12" stop-opacity="0"/></radialGradient>' +
-      '<linearGradient id="hg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#B58AFF" stop-opacity=".9"/><stop offset="1" stop-color="#4A1FA8" stop-opacity=".25"/></linearGradient>' +
-      '<linearGradient id="hg3" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9147FF" stop-opacity=".7"/><stop offset="1" stop-color="#1D1450" stop-opacity=".1"/></linearGradient></defs>' +
-      '<rect width="900" height="620" fill="url(#hg1)"/>' +
-      '<path d="M420 40 C640 60 760 200 700 380 C660 500 520 560 380 600 C440 470 420 330 300 250 C380 200 420 130 420 40Z" fill="url(#hg2)" opacity=".55"/>' +
-      '<path d="M520 140 C690 170 800 290 740 450 C700 540 600 590 500 610 C540 500 520 400 440 330 C500 290 530 220 520 140Z" fill="url(#hg3)" opacity=".7"/>' +
-      '<path d="M300 250 C420 320 440 470 380 600 L200 620 C250 520 260 380 180 300Z" fill="#14093A" opacity=".55"/>' +
-      '<path d="M420 40 C470 120 440 200 360 250 M520 140 C580 230 560 330 480 400" fill="none" stroke="#D6BEFF" stroke-opacity=".35" stroke-width="2"/>' +
-      '</svg>';
-  }
-
-  window.ProductArt = { svg: svg, heroSvg: heroSvg, hex: function (c) { return HEX[String(c || '').toLowerCase()] || '#6B7280'; } };
+  window.ProductArt = { svg: svg, hex: function (c) { return HEX[String(c || '').toLowerCase()] || '#6B7280'; } };
 })();

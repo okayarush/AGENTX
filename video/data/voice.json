@@ -1,0 +1,313 @@
+{
+ "engine": "Kokoro-82M \u00b7 af_bella \u00b7 speed 0.96",
+ "lines": [
+  {
+   "id": "a1-1",
+   "act": 1,
+   "start": 292,
+   "end": 386,
+   "text": "What if your shopping assistant could find the *right product*",
+   "spoken": "What if your shopping assistant could find the right product",
+   "captionFrom": 289,
+   "captionTo": 388,
+   "globalStart": 292
+  },
+  {
+   "id": "a1-2",
+   "act": 1,
+   "start": 391,
+   "end": 435,
+   "text": "before you even *finish asking?*",
+   "spoken": "before you even finish asking?",
+   "captionFrom": 388,
+   "captionTo": 449,
+   "globalStart": 391
+  },
+  {
+   "id": "a2-1",
+   "act": 2,
+   "start": 30,
+   "end": 100,
+   "text": "Today, a conventional agent *waits.*",
+   "spoken": "Today, a conventional agent waits.",
+   "captionFrom": 27,
+   "captionTo": 114,
+   "globalStart": 630
+  },
+  {
+   "id": "a2-2",
+   "act": 2,
+   "start": 170,
+   "end": 214,
+   "text": "It collects the whole request,",
+   "spoken": "It collects the whole request,",
+   "captionFrom": 167,
+   "captionTo": 228,
+   "globalStart": 770
+  },
+  {
+   "id": "a2-3",
+   "act": 2,
+   "start": 485,
+   "end": 544,
+   "text": "and only *then* begins searching.",
+   "spoken": "and only then begins, searching.",
+   "captionFrom": 482,
+   "captionTo": 558,
+   "globalStart": 1085
+  },
+  {
+   "id": "a2-4",
+   "act": 2,
+   "start": 596,
+   "end": 661,
+   "text": "But intent doesn't arrive all at once.",
+   "spoken": "But intent doesn't arrive all at once.",
+   "captionFrom": 593,
+   "captionTo": 675,
+   "globalStart": 1196
+  },
+  {
+   "id": "a2-5",
+   "act": 2,
+   "start": 680,
+   "end": 740,
+   "text": "It unfolds, *word by word.*",
+   "spoken": "It unfolds, word by word.",
+   "captionFrom": 677,
+   "captionTo": 750,
+   "globalStart": 1280
+  },
+  {
+   "id": "a3-1",
+   "act": 3,
+   "start": 36,
+   "end": 98,
+   "text": "ANTICIPATE takes a *different approach.*",
+   "spoken": "Anticipate takes a different approach.",
+   "captionFrom": 33,
+   "captionTo": 112,
+   "globalStart": 1386
+  },
+  {
+   "id": "a3-2",
+   "act": 3,
+   "start": 150,
+   "end": 219,
+   "text": "It processes the request *as it arrives.*",
+   "spoken": "It processes the request as it arrives.",
+   "captionFrom": 147,
+   "captionTo": 233,
+   "globalStart": 1500
+  },
+  {
+   "id": "a3-3",
+   "act": 3,
+   "start": 300,
+   "end": 364,
+   "text": "Each word can change what the shopper wants.",
+   "spoken": "Each word can change what the shopper wants.",
+   "captionFrom": 297,
+   "captionTo": 378,
+   "globalStart": 1650
+  },
+  {
+   "id": "a3-4",
+   "act": 3,
+   "start": 450,
+   "end": 531,
+   "text": "Brand, colour, category, budget and size",
+   "spoken": "Brand, colour, category, budget and size",
+   "captionFrom": 447,
+   "captionTo": 545,
+   "globalStart": 1800
+  },
+  {
+   "id": "a3-5",
+   "act": 3,
+   "start": 560,
+   "end": 607,
+   "text": "become *structured constraints.*",
+   "spoken": "become structured constraints.",
+   "captionFrom": 557,
+   "captionTo": 621,
+   "globalStart": 1910
+  },
+  {
+   "id": "a3-6",
+   "act": 3,
+   "start": 822,
+   "end": 897,
+   "text": "And the search begins *before the sentence ends.*",
+   "spoken": "And the search begins before the sentence ends.",
+   "captionFrom": 819,
+   "captionTo": 911,
+   "globalStart": 2172
+  },
+  {
+   "id": "a4-1",
+   "act": 4,
+   "start": 12,
+   "end": 118,
+   "text": "But anticipation without *reliability* is dangerous.",
+   "spoken": "But anticipation without reliability is dangerous.",
+   "captionFrom": 9,
+   "captionTo": 132,
+   "globalStart": 2412
+  },
+  {
+   "id": "a4-2",
+   "act": 4,
+   "start": 628,
+   "end": 672,
+   "text": "People *change their minds.*",
+   "spoken": "People change their minds.",
+   "captionFrom": 625,
+   "captionTo": 679,
+   "globalStart": 3028
+  },
+  {
+   "id": "a4-3",
+   "act": 4,
+   "start": 682,
+   "end": 734,
+   "text": "The agent must know what was asked,",
+   "spoken": "The agent must know what was asked,",
+   "captionFrom": 679,
+   "captionTo": 743,
+   "globalStart": 3082
+  },
+  {
+   "id": "a4-4",
+   "act": 4,
+   "start": 746,
+   "end": 787,
+   "text": "and when it is *safe to act.*",
+   "spoken": "and when it is safe to act.",
+   "captionFrom": 743,
+   "captionTo": 801,
+   "globalStart": 3146
+  },
+  {
+   "id": "a4-5",
+   "act": 4,
+   "start": 856,
+   "end": 923,
+   "text": "When the request changes, it *adapts.*",
+   "spoken": "When the request changes, it adapts.",
+   "captionFrom": 853,
+   "captionTo": 937,
+   "globalStart": 3256
+  },
+  {
+   "id": "a5-1",
+   "act": 5,
+   "start": 20,
+   "end": 85,
+   "text": "The challenge isn't just *searching early.*",
+   "spoken": "The challenge isn't just searching early.",
+   "captionFrom": 17,
+   "captionTo": 99,
+   "globalStart": 3470
+  },
+  {
+   "id": "a5-2",
+   "act": 5,
+   "start": 160,
+   "end": 239,
+   "text": "It's knowing when a prediction is *safe to act on.*",
+   "spoken": "It's knowing when a prediction is safe to act on.",
+   "captionFrom": 157,
+   "captionTo": 253,
+   "globalStart": 3610
+  },
+  {
+   "id": "a5-3",
+   "act": 5,
+   "start": 288,
+   "end": 355,
+   "text": "Early discovery, *careful commitment,*",
+   "spoken": "Early discovery, careful commitment,",
+   "captionFrom": 285,
+   "captionTo": 363,
+   "globalStart": 3738
+  },
+  {
+   "id": "a5-4",
+   "act": 5,
+   "start": 366,
+   "end": 445,
+   "text": "and candidates that narrow as constraints arrive,",
+   "spoken": "and candidates that narrow as constraints arrive,",
+   "captionFrom": 363,
+   "captionTo": 459,
+   "globalStart": 3816
+  },
+  {
+   "id": "a5-5",
+   "act": 5,
+   "start": 492,
+   "end": 526,
+   "text": "even in *Hinglish.*",
+   "spoken": "even in Hing glish.",
+   "captionFrom": 489,
+   "captionTo": 540,
+   "globalStart": 3942
+  },
+  {
+   "id": "a6-1",
+   "act": 6,
+   "start": 18,
+   "end": 63,
+   "text": "Underneath is *AgentX:*",
+   "spoken": "Underneath is Agent X:",
+   "captionFrom": 15,
+   "captionTo": 77,
+   "globalStart": 4368
+  },
+  {
+   "id": "a6-2",
+   "act": 6,
+   "start": 108,
+   "end": 218,
+   "text": "a deterministic streaming engine, *fast and reproducible.*",
+   "spoken": "a deterministic streaming engine, fast and reproducible.",
+   "captionFrom": 105,
+   "captionTo": 232,
+   "globalStart": 4458
+  },
+  {
+   "id": "a6-3",
+   "act": 6,
+   "start": 240,
+   "end": 299,
+   "text": "On our *development set,* we measure",
+   "spoken": "On our development set, we measure",
+   "captionFrom": 237,
+   "captionTo": 313,
+   "globalStart": 4590
+  },
+  {
+   "id": "a6-4",
+   "act": 6,
+   "start": 340,
+   "end": 420,
+   "text": "whether it finds the right product, *how early,*",
+   "spoken": "whether it finds the right product, how early,",
+   "captionFrom": 337,
+   "captionTo": 434,
+   "globalStart": 4690
+  },
+  {
+   "id": "a6-5",
+   "act": 6,
+   "start": 445,
+   "end": 515,
+   "text": "and whether it committed to a *wrong one* on the way.",
+   "spoken": "and whether it committed to a wrong one on the way.",
+   "captionFrom": 442,
+   "captionTo": 529,
+   "globalStart": 4795
+  }
+ ]
+}

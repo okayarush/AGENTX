@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "demo_ui/index.html"
+        ],
+        "createdAt": "2026-11-28T19:08:52.967Z",
+        "reason": "agent triage: 318 rendered text runs measured against actual pixels in 5 states; only the correction badge failed and was fixed. Static check does not see the dark window gradient from styles.css"
+      }
+    ]
+  }
+}

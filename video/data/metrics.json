@@ -1,0 +1,60 @@
+{
+ "dataset": "dev.jsonl",
+ "ours": {
+  "requests": 300,
+  "accuracy": 1.0,
+  "wrong_commits": 0,
+  "requests_with_wrong_commit": 0,
+  "early_words": 0.7233333333333334,
+  "early_share": 0.050584866662753934,
+  "oracle_share": 0.162917457245496,
+  "searches": 1.0766666666666667,
+  "wasted": 0.07666666666666666,
+  "score": 42.88175866643196
+ },
+ "baseline": {
+  "requests": 300,
+  "accuracy": 0.5266666666666666,
+  "wrong_commits": 0,
+  "requests_with_wrong_commit": 0,
+  "early_words": 0.0,
+  "early_share": 0.0,
+  "oracle_share": 0.162917457245496,
+  "searches": 1.5333333333333334,
+  "wasted": 0.5333333333333333,
+  "score": 19.99999999999996
+ },
+ "searched_before_last_word": 273,
+ "selected_suites": [
+  {
+   "suite": "mid_reversal",
+   "n": 40,
+   "accuracy": 1.0,
+   "wrong_commits": 0
+  },
+  {
+   "suite": "end_reversal",
+   "n": 40,
+   "accuracy": 1.0,
+   "wrong_commits": 0
+  },
+  {
+   "suite": "negation_override",
+   "n": 40,
+   "accuracy": 1.0,
+   "wrong_commits": 0
+  },
+  {
+   "suite": "late_constraint",
+   "n": 40,
+   "accuracy": 1.0,
+   "wrong_commits": 0
+  },
+  {
+   "suite": "hinglish_stress",
+   "n": 40,
+   "accuracy": 1.0,
+   "wrong_commits": 0
+  }
+ ]
+}

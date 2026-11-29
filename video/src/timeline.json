@@ -1,0 +1,18 @@
+{
+ "fps": 30,
+ "acts": [
+  {"name": "01 The Question", "frames": 600},
+  {"name": "02 The Problem", "frames": 750},
+  {"name": "03 The Intelligence", "frames": 1050},
+  {"name": "04 The Moment of Truth", "frames": 1050},
+  {"name": "05 Knowing When to Act", "frames": 900},
+  {"name": "06 Evidence", "frames": 600},
+  {"name": "07 The Future", "frames": 450}
+ ],
+ "act1Lines": [[90, "black running shoes"], [190, "size nine"], [262, "under four thousand"]],
+ "act1FramesPerChar": 2.6,
+ "act2": {"firstWord": 60, "perWord": 25},
+ "act3Words": [140, 172, 204, 240, 300, 322, 346, 390, 440, 462, 486, 540, 690, 720, 784, 806, 905, 925],
+ "act4Words": [70, 104, 138, 172, 206, 240, 320, 450, 476, 600, 690, 720, 752, 826, 862, 884],
+ "act5Words": [40, 66, 94, 128, 166, 196, 222, 250, 300, 334, 372, 410, 460, 520]
+}

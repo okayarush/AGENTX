@@ -1,0 +1,29 @@
+{
+  "name": "anticipate-film",
+  "private": true,
+  "devDependencies": {
+    "@types/react": "19.2.2",
+    "playwright": "^1.56.1",
+    "typescript": "5.9.3"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.547",
+    "@remotion/cli": "4.0.547",
+    "@remotion/media": "4.0.547",
+    "@remotion/renderer": "4.0.547",
+    "kokoro-js": "1.2.1",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.547"
+  },
+  "scripts": {
+    "data": "cd .. && python3 -B video/capture/export_data.py",
+    "capture": "node capture/capture.mjs",
+    "stills": "node stills.mjs && node sheet.mjs",
+    "studio": "remotion studio src/index.ts",
+    "voice": "node audio/tts.mjs && audio/.venv/bin/python audio/voice.py && audio/.venv/bin/python audio/synth.py",
+    "verify": "python3 -B capture/verify.py",
+    "render": "remotion render src/index.ts Film out/untrimmed.mp4 --crf=18 --concurrency=6 && remotion ffmpeg -v error -i out/untrimmed.mp4 -c:v copy -c:a aac -b:a 320k -t 179.97 -movflags +faststart -y out/anticipate-draft.mp4 && rm out/untrimmed.mp4",
+    "sound": "audio/.venv/bin/python audio/synth.py"
+  }
+}
